@@ -1,0 +1,22 @@
+{
+  "features": [
+    {
+      "id": "HAR-001",
+      "name": "Arnés y agentes del bot",
+      "description": "Coordinar producto, diseño, desarrollo, corrección, datos, pruebas y revisión con evidencia reproducible.",
+      "dependencies": [],
+      "owner": "coordinador",
+      "status": "done",
+      "acceptance": [
+        "Los siete perfiles de Codex definen responsabilidades y entregas.",
+        "El flujo vincula PRD, RFC, skills y criterios verificables.",
+        "Existe una puerta reproducible de tipos, pruebas y compilación y un relevo de sesión."
+      ],
+      "evidence": [
+        "progress.md · HAR-001 · Siete perfiles TOML válidos y registrados en AGENTS.md.",
+        "docs/templates/prd.md y docs/templates/rfc.md comparten IDs de aceptación.",
+        "npm run verify y bash init.sh finalizaron con salida 0. Pasaron 23 pruebas en 6 suites, el chequeo de tipos y el build."
+      ]
+    }
+  ]
+}
