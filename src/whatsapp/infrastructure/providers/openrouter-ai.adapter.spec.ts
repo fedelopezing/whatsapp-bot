@@ -134,7 +134,7 @@ describe('OpenRouterAiAdapter', () => {
           { role: 'user', content: 'Quiero una figura' },
         ],
       }),
-      expect.objectContaining({ timeout: 9000 }),
+      expect.objectContaining({ timeout: 30_000 }),
     );
   });
 
@@ -246,7 +246,7 @@ describe('OpenRouterAiAdapter', () => {
           },
         ]),
       }),
-      expect.objectContaining({ timeout: 8000 }),
+      expect.objectContaining({ timeout: 20_000 }),
     );
   });
 

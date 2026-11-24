@@ -35,8 +35,8 @@ Mensaje -> extractQualification (BOT-002) -> Dominio valida y arma directiva -> 
 
 ## 4. Presupuesto de tiempo y resiliencia
 
-- El lease del worker de bandeja es de 30 s (`WhatsappInboxWorkerService`).
-- `extractQualification` (máximo 2 intentos de hasta 9 s = máx. 18 s) + `generateGuidedReply` (1 intento de hasta 8 s) suman como máximo ~26 s en el peor caso, manteniendo margen dentro del lease de 30 s.
+- El lease del worker de bandeja es de 90 s (`WhatsappInboxWorkerService`).
+- `extractQualification` (máximo 2 intentos de hasta 30 s = máx. 60 s) + `generateGuidedReply` (1 intento de hasta 20 s) suman como máximo ~80 s en el peor caso, manteniendo margen dentro del lease de 90 s.
 - `maxRetries: 0` en el cliente OpenAI evita reintentos ocultos del SDK.
 
 ## 5. Plan de implementación atómico y DoD

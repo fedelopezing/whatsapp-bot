@@ -32,7 +32,7 @@ import {
 } from '../domain/ports/tenant-lookup.port';
 import { TurnHandoffOutput, WhatsappBotService } from './whatsapp-bot.service';
 
-const INBOUND_LEASE_MS = 30_000;
+const INBOUND_LEASE_MS = 90_000;
 const MAX_INBOUND_ATTEMPTS = 5;
 const MAX_OUTBOUND_ATTEMPTS = 5;
 const OUTBOUND_BATCH_SIZE = 10;

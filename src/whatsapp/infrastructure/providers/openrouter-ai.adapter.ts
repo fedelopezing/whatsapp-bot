@@ -22,10 +22,10 @@ import {
 import { logProviderFailure } from './utils/provider-error.util';
 
 const EXTRACTION_MAX_TOKENS = 1024;
-const EXTRACTION_TIMEOUT_MS = 9000;
+const EXTRACTION_TIMEOUT_MS = 30_000;
 const EXTRACTION_MAX_ATTEMPTS = 2;
 const GUIDED_REPLY_MAX_TOKENS = 550;
-const GUIDED_REPLY_TIMEOUT_MS = 8000;
+const GUIDED_REPLY_TIMEOUT_MS = 20_000;
 
 @Injectable()
 export class OpenRouterAiAdapter implements WhatsappAiProviderPort {
