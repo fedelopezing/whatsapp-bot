@@ -2,18 +2,21 @@
 
 ## Current Objective
 
-HAR-001 completado el 2026-11-21. El equipo y la puerta de verificación están configurados. La próxima tarea de producto depende del siguiente pedido.
+`BOT-002` y `BOT-003` completados y verificados con `npm run verify` (13 suites, 73 pruebas). El bot piloto ahora recupera respuestas breves mediante `json_schema` + reintento acotado y redacta respuestas naturales con `profile.systemPrompt` guiado por la directiva de dominio (`Opción A`), manteniendo fallback determinístico seguro.
 
 ## Files
 
-- `AGENTS.md` contiene la asignación de roles, skills y criterios de cierre.
-- `.codex/agents/` contiene los siete perfiles. `docs/templates/` contiene los formatos del PRD y del RFC.
-- `package.json` e `init.sh` exponen la verificación. `progress.md` conserva los resultados de esta entrega.
+- `src/whatsapp/domain/ports/ai-provider.port.ts` — Nuevo contrato `generateGuidedReply` y `GuidedReplyResult`.
+- `src/whatsapp/domain/services/whatsapp-profile-qualification.domain.ts` — `qualificationJsonSchema`, `buildPilotTurnDirective` y `buildDeterministicPilotReply`.
+- `src/whatsapp/infrastructure/providers/openrouter-ai.adapter.ts` — Recuperación de `extractQualification` (`BOT-002`) e implementación de `generateGuidedReply` (`BOT-003`).
+- `src/whatsapp/application/whatsapp-bot.service.ts` — Integración híbrida en `qualifyPilotTurn`.
+- `src/tenants/domain/constants/default-puntocode-random.seed.ts` — Prompts piloto pulidos para WhatsApp.
+- `docs/features/BOT-002/rfc.md`, `docs/features/BOT-003/prd.md`, `docs/features/BOT-003/rfc.md` — Documentación y DoD actualizados.
 
 ## Blockers
 
-Ninguno para HAR-001. La verificación usó las dependencias instaladas y Node 22.23.4. La instalación desde cero requiere tener disponible el paquete local indicado en `package.json`.
+Para el ensayo piloto (`BOT-001` Fase 4) siguen pendientes: confirmar el `phone_number_id` definitivo en Meta y los destinatarios de aviso finales. En una base PostgreSQL ya sembrada, si se desea aplicar los `systemPrompt` nuevos sin re-sembrar, actualizar el tenant vía `PATCH /api/v1/admin/tenants/:id`.
 
 ## Recommended Next Step
 
-Leé el nuevo pedido, consultá `feature_list.json` y registrá sus criterios. Para definir un flujo nuevo, asigná el PRD a `product_analyst`. Para un defecto con resultado esperado conocido, entregá el síntoma y la entrada de prueba a `bug_fixer`.
+Resetear la sesión de prueba (`POST /api/v1/admin/sessions/:sessionId/reset`), levantar el servidor (`npm run start:dev`) y probar por WhatsApp la secuencia `"Hola"` → `"Juan perez"` → consulta comercial → cierre.

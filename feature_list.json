@@ -1,6 +1,81 @@
 {
   "features": [
     {
+      "id": "BOT-003",
+      "name": "Redacción conversacional híbrida para perfiles piloto",
+      "description": "Activar el systemPrompt de Puntocode y RANDOM mediante generación guiada por directiva de dominio (Opción A) con fallback determinístico y ajuste de prompts.",
+      "dependencies": ["BOT-001", "BOT-002"],
+      "owner": "senior_backend",
+      "status": "done",
+      "acceptance": [
+        "Primer saludo en Puntocode y RANDOM responde de forma natural usando generateGuidedReply y directiva de dominio.",
+        "Consultas parciales y comerciales respetan reglas autorizadas sin inventar precios/plazos y piden solo 1 o 2 datos faltantes.",
+        "Un fallo en generateGuidedReply usa fallback determinístico amable sin disparar ai_unavailable ni perder datos.",
+        "npm run verify pasa completo."
+      ],
+      "evidence": [
+        "RFC y PRD completados en docs/features/BOT-003/prd.md y docs/features/BOT-003/rfc.md.",
+        "2026-11-23: npm run verify finalizó con código 0 (format:check, lint, typecheck, build, 13 suites / 73 pruebas en Jest)."
+      ]
+    },
+    {
+      "id": "BOT-002",
+      "name": "Calificación de respuestas breves por WhatsApp",
+      "description": "Recuperar la extracción de campos ante respuestas incompletas de OpenRouter en los perfiles piloto.",
+      "dependencies": ["BOT-001"],
+      "owner": "bug_fixer",
+      "status": "done",
+      "acceptance": ["Reconocer un nombre aislado y preguntar por los datos pendientes.", "Acotar los reintentos y mantener la derivación ante indisponibilidad persistente."],
+      "evidence": [
+        "RFC completado en docs/features/BOT-002/rfc.md con json_schema estricto, max_tokens=1024, hasta 2 intentos acotados (9 s) y maxRetries=0.",
+        "2026-11-23: npm run verify finalizó con código 0 (13 suites / 73 pruebas en Jest)."
+      ]
+    },
+    {
+      "id": "HAR-003",
+      "name": "Control de calidad de TypeScript y GitHub Actions",
+      "description": "Aplicar formato, lint, tipos, compilación y Jest con cobertura en local y en GitHub Actions.",
+      "dependencies": ["HAR-002"],
+      "owner": "coordinador",
+      "status": "in_progress",
+      "acceptance": [
+        "npm ci instala en un entorno aislado sin la dependencia local de Astro.",
+        "npm run verify completa los cinco controles y las pruebas negativas confirman que Prettier y ESLint detectan sus errores respectivos.",
+        "Code Quality Check pasa en GitHub Actions para un push o PR dirigido a main o develop."
+      ],
+      "evidence": [
+        "docs/features/HAR-003/rfc.md registra la instalación aislada, las pruebas negativas y 57 pruebas aprobadas en 12 suites.",
+        "La revisión local confirmó la sintaxis YAML y la paridad de comandos con npm run verify. Falta el primer run en GitHub Actions."
+      ]
+    },
+    {
+      "id": "ARC-001",
+      "name": "Refactor hexagonal de módulos tenants y whatsapp",
+      "description": "Migrar src/tenants y src/whatsapp a arquitectura hexagonal por módulo con utils reutilizables, Swagger completo y test de fronteras en npm run verify.",
+      "dependencies": ["HAR-002"],
+      "owner": "tech_lead",
+      "status": "done",
+      "acceptance": [
+        "src/tenants y src/whatsapp respetan las capas domain, application e infrastructure de CONSTITUTION.md.",
+        "Controllers, repositorios y adaptadores usan utils reutilizables de Swagger y manejo de excepciones por módulo.",
+        "npm run verify pasa incluyendo el test automático de fronteras arquitectónicas y contratos OpenAPI."
+      ],
+      "evidence": [
+        "RFC completado en docs/features/ARC-001/rfc.md.",
+        "2026-11-23: npm run verify finalizó con código 0 (tsc --noEmit, 12 suites / 57 pruebas en Jest, nest build)."
+      ]
+    },
+    {
+      "id": "HAR-002",
+      "name": "Constitución de ingeniería y contrato Swagger",
+      "description": "Adaptar la Constitución al modelo de referencia y al backend de Puntocode.",
+      "dependencies": ["HAR-001"],
+      "owner": "coordinador",
+      "status": "done",
+      "acceptance": ["Preservar los límites hexagonales y documentar Swagger obligatorio para cada endpoint con criterios de revisión y QA."],
+      "evidence": ["CONSTITUTION.md, secciones 1 a 17 y checklist de pull request."]
+    },
+    {
       "id": "HAR-001",
       "name": "Arnés y agentes del bot",
       "description": "Coordinar producto, diseño, desarrollo, corrección, datos, pruebas y revisión con evidencia reproducible.",
@@ -16,6 +91,22 @@
         "progress.md · HAR-001 · Siete perfiles TOML válidos y registrados en AGENTS.md.",
         "docs/templates/prd.md y docs/templates/rfc.md comparten IDs de aceptación.",
         "npm run verify y bash init.sh finalizaron con salida 0. Pasaron 23 pruebas en 6 suites, el chequeo de tipos y el build."
+      ]
+    },
+    {
+      "id": "BOT-001",
+      "name": "Atención, calificación y derivación por WhatsApp",
+      "description": "Primer lanzamiento para Puntocode y RANDOM desde el número de WhatsApp de Puntocode, con un tenant y dos perfiles comerciales.",
+      "dependencies": [],
+      "owner": "tech_lead",
+      "status": "in_progress",
+      "acceptance": [
+        "Cumplir los criterios del primer lanzamiento en docs/prd-puntocode-random-bot.md y la matriz de aceptación de docs/features/BOT-001/rfc.md."
+      ],
+      "evidence": [
+        "PRD general redactado en docs/features/BOT-001/prd.md. Define AC-1 a AC-9.",
+        "RFC en docs/features/BOT-001/rfc.md con el DoD de fase 1 verificado en PostgreSQL descartable.",
+        "DoD de fase 2 verificado en Jest con Meta y OpenRouter simulados. Worker y despacho desde la bandeja pendientes en fase 3."
       ]
     }
   ]

@@ -1,0 +1,40 @@
+name: Code Quality Check
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality-scan:
+    runs-on: ubuntu-latest
+    env:
+      NODE_ENV: test
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.15.1'
+          cache: npm
+      - name: Instalar dependencias
+        run: npm ci
+      - name: Verificar formato (Prettier)
+        run: npm run format:check
+      - name: Analizar código (ESLint)
+        run: npm run lint
+      - name: Verificar tipos (TypeScript)
+        run: npm run typecheck
+      - name: Compilar proyecto
+        run: npm run build
+      - name: Ejecutar pruebas y cobertura (Jest)
+        run: npm run test:cov -- --ci --maxWorkers=2
