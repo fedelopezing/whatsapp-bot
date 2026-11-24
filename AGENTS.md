@@ -2,7 +2,7 @@
 
 ## Startup Workflow
 
-1. Leé `README.md`, `feature_list.json` y `session-handoff.md`. Consultá `progress.md` para recuperar decisiones o resultados anteriores.
+1. Leé `CONSTITUTION.md`, `README.md`, `feature_list.json` y `session-handoff.md`. Consultá `progress.md` para recuperar decisiones o resultados anteriores.
 2. **One feature at a time.** El chat principal coordina una tarea autorizada. Si es nueva, agregá una entrada con ID, nombre, descripción, dependencias, criterios observables, responsable, estado y evidencia. Usá `pending`, `in_progress`, `blocked` o `done`. Un bloqueo debe indicar qué impide avanzar.
 3. **Scope.** Identificá la entrada real del cambio en `src/tenants`, `src/whatsapp` o `src/common`. Revisá los specs vecinos y el estado del workspace. Antes de implementar, comprobá la línea de base con `npm run verify` o el spec que reproduce el defecto.
 
@@ -13,18 +13,20 @@ El coordinador asigna a cada agente el ID, objetivo, criterios, contexto, archiv
 | Cuando el pedido requiere | Agente | Entrega |
 | --- | --- | --- |
 | Definir una funcionalidad | `product_analyst` | PRD en `docs/features/<id>/prd.md` con criterios AC numerados |
-| Decidir contratos, arquitectura o persistencia | `tech_lead` | RFC en `docs/features/<id>/rfc.md` con decisiones, responsables y pruebas |
+| Planificar la implementación | `tech_lead` | RFC en `docs/features/<id>/rfc.md` con contratos, tareas por fase y DoD paso a paso para QA |
 | Implementar comportamiento del bot | `senior_backend` | Cambio en los módulos asignados y evidencia por criterio |
 | Corregir una regresión | `bug_fixer` | Reproducción, causa, corrección y resultado de la misma prueba |
 | Cambiar esquema, consultas o migraciones | `data_engineer` | Cambio compatible, verificación de datos y recuperación |
-| Verificar criterios o añadir cobertura | `qa_engineer` | Specs Jest, resultados y límites de la prueba |
+| Verificar criterios o añadir cobertura | `qa_engineer` | Pruebas del DoD ejecutadas por fase con resultados y evidencia |
 | Revisar la entrega | `code_reviewer` | Hallazgos priorizados o conformidad con evidencia |
 
-Para una funcionalidad con decisiones de producto y arquitectura, pasá del PRD al RFC, luego a implementación, QA y revisión. Para un bug con resultado esperado conocido, andá directo a reproducción y corrección. Usá las plantillas de `docs/templates` cuando corresponda. Si el cliente carece de subagentes, el chat principal puede seguir los mismos perfiles de `.codex/agents` en secuencia.
+Antes de implementar una funcionalidad o corrección del bot, asigná a `tech_lead` el RFC con `docs/templates/rfc.md`. Para una funcionalidad nueva, `product_analyst` redacta primero el PRD. Si ya existe el documento de la tarea, actualizalo en su ruta. Para un bug acotado, el RFC puede tener una fase con reproducción, corrección y prueba de regresión. QA ejecuta el DoD de cada fase del RFC y registra sus resultados.
+
+Los perfiles del proyecto están en `.codex/agents/<nombre>.toml`. Asigná el agente por su nombre e incluí el objetivo, los criterios y los archivos asignados. Si el cliente carece de subagentes, leé `developer_instructions` y aplicá el perfil desde el chat principal.
 
 ## Skills y contratos del proyecto
 
-Leé `.agents/skills/<nombre>/SKILL.md` según el cambio. Abrí las referencias concretas que apliquen.
+La arquitectura, pureza de capas, aislamiento entre módulos, invariantes de seguridad y reglas de enforcement se rigen por `CONSTITUTION.md` (fuente de verdad). Leé `.agents/skills/<nombre>/SKILL.md` según el cambio y abrí las referencias concretas que apliquen.
 
 - **TypeScript y NestJS.** Usá `typescript-best-practices`, `nestjs-best-practices` y `nestjs-patterns`. Validá entradas en los límites y mantené la lógica de negocio en proveedores inyectados.
 - **Datos.** Antes de cambiar PostgreSQL usá `supabase-postgres-best-practices`. Para entidades y repositorios sumá `typeorm`, y para cambios de esquema o datos existentes, `database-migrations`. El bot identifica al tenant por `phone_number_id` y la sesión por `tenantId` y `phoneNumber`. En producción TypeORM tiene `synchronize` desactivado.
@@ -35,11 +37,14 @@ Leé `.agents/skills/<nombre>/SKILL.md` según el cambio. Abrí las referencias 
 ## Verification Commands
 
 - Con Node y npm activos y dependencias instaladas, ejecutá `npm run verify` desde la raíz (PowerShell, CMD o shell POSIX). En Bash también podés usar `bash init.sh`.
-- La puerta ejecuta en orden `npm run typecheck`, `npm test -- --runInBand` y `npm run build`. Se detiene ante el primer error. En una instalación nueva, revisá primero la dependencia local `file:../../Astro/puntocode` declarada en `package.json` y usá `npm ci`.
+- Instalá con `npm ci`. La puerta ejecuta formato, lint, tipos, build y Jest con cobertura. Se detiene ante el primer fallo.
+- Usá `npm run format` para normalizar TypeScript y `npm run lint:fix` para aplicar las correcciones automáticas de ESLint. `npm run format:check` y `npm run lint` solo verifican. GitHub Actions repite los controles en pushes y PR dirigidos a `main` o `develop`.
 - Para iterar sobre un caso, ejecutá por ejemplo `npm test -- --runInBand --runTestsByPath src/whatsapp/services/whatsapp-router.service.spec.ts`. Para medir cobertura usá `npm run test:cov -- --runInBand`.
 
 ## Definition of Done
 
+- Cada fase del RFC tiene tareas marcables con responsable y dependencias, y pasos de prueba marcables con AC, entorno, datos, acción, resultado esperado y evidencia. Cada AC tiene al menos una prueba vinculada.
+- QA marca un paso tras comprobar el resultado esperado y registrar evidencia. Si falla o queda bloqueado, deja la casilla abierta y registra el motivo y la prueba que queda pendiente. El coordinador cierra la fase cuando todas sus tareas y pruebas requeridas están completas.
 - Se cumplen los criterios de la tarea y cada uno tiene evidencia localizable. Para código, corré `npm run verify` después de la última corrección. Si el contrato exige integración real, registrá su prueba en un entorno de prueba adecuado.
 - Resolvé los hallazgos que invaliden un criterio. Una verificación requerida que falta o falla mantiene el trabajo abierto. Para un pedido exclusivamente documental, verificá el contenido, las rutas y la trazabilidad.
 

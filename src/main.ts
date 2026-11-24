@@ -2,14 +2,18 @@ import { Logger, ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { AppModule } from './app.module';
+import { SWAGGER_DARK_THEME } from './swagger/swagger-theme';
 
 async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
+  const app = await NestFactory.create(AppModule, { rawBody: true });
   const logger = new Logger('Bootstrap');
 
   const originsRaw = process.env.ALLOWED_ORIGINS;
   const origin = originsRaw
-    ? originsRaw.split(',').map((o) => o.trim()).filter(Boolean)
+    ? originsRaw
+        .split(',')
+        .map((o) => o.trim())
+        .filter(Boolean)
     : true;
   app.enableCors({ origin, credentials: true });
 
@@ -33,7 +37,10 @@ async function bootstrap() {
     .build();
 
   const document = SwaggerModule.createDocument(app, swaggerConfig);
-  SwaggerModule.setup('api/v1/docs', app, document);
+  SwaggerModule.setup('api/v1/docs', app, document, {
+    customSiteTitle: 'Puntocode API - Modo oscuro',
+    customCss: SWAGGER_DARK_THEME,
+  });
 
   const port = Number(process.env.PORT) || 3005;
   await app.listen(port);
@@ -41,4 +48,9 @@ async function bootstrap() {
   logger.log(`Swagger docs at http://localhost:${port}/api/v1/docs`);
 }
 
-bootstrap();
+bootstrap().catch((error: unknown) => {
+  const logger = new Logger('Bootstrap');
+  const message =
+    error instanceof Error ? error.message : 'Unknown startup failure';
+  logger.error(message);
+});

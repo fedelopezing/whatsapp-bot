@@ -14,18 +14,33 @@ Cada cliente (Tenant) se identifica automáticamente por el `phone_number_id` qu
 
 ## Inicio Rápido
 
-Para desarrollar con los agentes del proyecto, abrí un chat de Codex en esta carpeta. Por ejemplo, pedile «Usá el arnés para diseñar e implementar [funcionalidad]» o «Usá `bug_fixer` para investigar [síntoma]». El flujo, las skills y las instrucciones para retomar trabajo están en [AGENTS.md](AGENTS.md). Con las dependencias instaladas, `npm run verify` ejecuta el chequeo de tipos, Jest y el build.
+Para desarrollar con los perfiles de [.codex/agents/](.codex/agents/), abrí un chat de Codex en esta carpeta. Podés pedirle «Usá el arnés para diseñar e implementar [funcionalidad]» o «Usá `bug_fixer` para investigar [síntoma]». El flujo, las skills y las instrucciones para retomar trabajo están en [AGENTS.md](AGENTS.md).
 
-1. Copiar `.env.example` a `.env` y completar credenciales (`DB_*`, `ADMIN_API_KEY`, `WHATSAPP_*`, `OPENROUTER_API_KEY`, `RESEND_API_KEY`).
+`product_analyst` define el PRD. Antes de implementar, `tech_lead` redacta el RFC técnico con tareas por fase. QA registra cada prueba en el DoD del RFC. [Plantilla del RFC](docs/templates/rfc.md)
+
+Instalá las dependencias con `npm ci` y ejecutá `npm run verify` antes de abrir un PR. GitHub Actions ejecuta los mismos controles en `main` y `develop`.
+
+| Comando | Control |
+| --- | --- |
+| `npm run format:check` | Verifica el formato con Prettier. |
+| `npm run format` | Aplica el formato. |
+| `npm run lint` | Ejecuta ESLint y falla ante errores o advertencias. |
+| `npm run lint:fix` | Aplica las correcciones automáticas de ESLint. |
+| `npm run verify` | Verifica formato, lint, tipos, build y Jest con cobertura. |
+
+1. Copiar `.env.example` a `.env` y completar credenciales (`DB_*`, `ADMIN_API_KEY`, `WHATSAPP_*`, `OPENROUTER_API_KEY`, `RESEND_API_KEY`). Para el POST del webhook, configurá `WHATSAPP_APP_SECRET` con el App Secret de Meta. El GET de verificación usa `WHATSAPP_VERIFY_TOKEN`.
 2. Crear la base de datos PostgreSQL (`puntocode_whatsapp_bot`).
 3. Instalar dependencias y levantar:
 
 ```bash
 npm install
+npm run migration:run
 npm run start:dev
 ```
 
-Al iniciar, `TenantsService` crea automáticamente el **Tenant #1 (`puntocode-random`)** con los perfiles de **Puntocode** y **RANDOM | Premium 3D Prints**.
+Al iniciar con un `WHATSAPP_PHONE_NUMBER_ID` válido, `TenantsService` crea el tenant `puntocode-random` con los perfiles de **Puntocode** y **RANDOM | Premium 3D Prints**. Para una base existente, respaldá el esquema y los datos antes de migrar. La primera migración valida los requisitos del esquema anterior y conserva las conversaciones. La sincronización automática de TypeORM está desactivada.
+
+El webhook autenticado guarda las entradas en PostgreSQL como pendientes. El despacho desde esa bandeja pertenece a la fase 3 del [RFC de BOT-001](docs/features/BOT-001/rfc.md).
 
 ## Endpoints Principales
 
