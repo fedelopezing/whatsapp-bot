@@ -17,6 +17,7 @@
     "typecheck": "tsc --noEmit",
     "migration:run": "typeorm-ts-node-commonjs migration:run -d src/database/data-source.ts",
     "migration:show": "typeorm-ts-node-commonjs migration:show -d src/database/data-source.ts",
+    "typeorm:run:prod": "typeorm migration:run -d dist/database/data-source.js",
     "verify": "npm run format:check && npm run lint && npm run typecheck && npm run build && npm run test:cov -- --ci --maxWorkers=2",
     "format": "prettier --write \"src/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\"",

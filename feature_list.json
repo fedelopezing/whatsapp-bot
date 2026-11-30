@@ -1,6 +1,24 @@
 {
   "features": [
     {
+      "id": "DEP-001",
+      "name": "Workflow de despliegue a Linode con GitHub Actions",
+      "description": "Configurar GitHub Actions para compilar el backend NestJS y desplegarlo vía rsync + PM2 hacia Linode con ejecución de migraciones de producción.",
+      "dependencies": ["HAR-003"],
+      "owner": "coordinador",
+      "status": "done",
+      "acceptance": [
+        "Existe .github/workflows/deploy.yml basado en el flujo de vyma_backend (push a main y workflow_dispatch).",
+        "Existe ecosystem.config.js para gestionar dist/main.js con PM2 y logs en logs/.",
+        "package.json expone typeorm:run:prod apuntando a dist/database/data-source.js.",
+        "npm run verify pasa completo tras los cambios."
+      ],
+      "evidence": [
+        "2026-11-30: Creados .github/workflows/deploy.yml y ecosystem.config.js; agregado script typeorm:run:prod en package.json.",
+        "2026-11-30: npm run verify finalizó con código 0 (13 suites / 73 pruebas en Jest) y se verificó dist/main.js y dist/database/data-source.js."
+      ]
+    },
+    {
       "id": "BOT-003",
       "name": "Redacción conversacional híbrida para perfiles piloto",
       "description": "Activar el systemPrompt de Puntocode y RANDOM mediante generación guiada por directiva de dominio (Opción A) con fallback determinístico y ajuste de prompts.",

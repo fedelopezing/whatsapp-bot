@@ -1,0 +1,58 @@
+name: Deploy Backend NestJS to Linode
+
+on:
+  push:
+    branches:
+      - main # O la rama que uses para producción (ej. develop o main)
+  workflow_dispatch: # Permite ejecutar el deploy manualmente desde la interfaz de GitHub
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.15.1'
+          cache: 'npm'
+
+      - name: Instalar dependencias
+        run: npm ci --no-audit --no-fund
+
+      - name: Compilar proyecto NestJS
+        run: npm run build
+
+      - name: Preparar archivos para despliegue
+        run: |
+          mkdir -p deploy
+          cp -r dist deploy/
+          cp package.json package-lock.json ecosystem.config.js deploy/
+
+      - name: Desplegar hacia Linode vía rsync (Zero-Downtime)
+        uses: easingthemes/ssh-deploy@v5.1.0
+        with:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          ARGS: '-rlgoDz --delete --exclude="logs" --exclude="node_modules" --exclude=".env"'
+          SOURCE: 'deploy/'
+          REMOTE_HOST: ${{ secrets.SSH_HOST }}
+          REMOTE_USER: ${{ secrets.SSH_USER }}
+          REMOTE_PORT: ${{ secrets.SSH_PORT }}
+          TARGET: ${{ secrets.TARGET_DIR }}
+          SCRIPT_AFTER_REQUIRED: true
+          SCRIPT_AFTER: |
+            cd ${{ secrets.TARGET_DIR }}
+            mkdir -p logs
+            npm ci --omit=dev --no-audit --no-fund
+            npm run typeorm:run:prod
+            pm2 reload ecosystem.config.js --update-env || pm2 start ecosystem.config.js
