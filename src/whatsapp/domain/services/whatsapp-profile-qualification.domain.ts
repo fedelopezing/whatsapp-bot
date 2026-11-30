@@ -132,6 +132,10 @@ export function buildPilotTurnDirective(
     );
   }
 
+  lines.push(
+    'Formato WhatsApp: para negritas usá siempre un solo asterisco (*texto*), nunca doble asterisco (**texto**).',
+  );
+
   return lines.join('\n');
 }
 
