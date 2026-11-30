@@ -1,5 +1,12 @@
 # Historial de trabajo
 
+## 2026-11-30 · DEP-001 · Workflow de despliegue a Linode (GitHub Actions)
+
+- Se creó `.github/workflows/deploy.yml` replicando el flujo de `vyma_backend` (`push` a `main` y `workflow_dispatch`, compilación NestJS, empaquetado en `deploy/` y despliegue vía `easingthemes/ssh-deploy@v5.1.0` con `rsync`, `npm ci --omit=dev`, migraciones y `pm2 reload/start`), alineado a Node `22.15.1` como `code-quality.yml` y excluyendo `.wwebjs*` al no usar `whatsapp-web.js`.
+- Se creó `ecosystem.config.js` en la raíz para ejecutar `dist/main.js` con PM2 en modo `fork` (`instances: 1`) y logs en `logs/err.log` y `logs/out.log`.
+- Se agregó `"typeorm:run:prod": "typeorm migration:run -d dist/database/data-source.js"` en `package.json`.
+- `npm run verify` finalizó con código 0 (13 suites, 73 pruebas) y se comprobó la existencia de `dist/main.js` y `dist/database/data-source.js`.
+
 ## 2026-11-23 · BOT-002 y BOT-003 · Recuperación de extracción y redacción híbrida (Opción A)
 
 - **BOT-002:** `OpenRouterAiAdapter.extractQualification` ahora solicita `response_format` (`json_schema` estricto con fallback automático a prompt ante 400/422), eleva `max_tokens` a `1024`, fija `maxRetries: 0` y ejecuta hasta 2 intentos acotados por timeout de `9000 ms` (terminando de inmediato ante 401/403).

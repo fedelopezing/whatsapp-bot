@@ -44,6 +44,7 @@ async function bootstrap() {
 
   const port = Number(process.env.PORT) || 3005;
   await app.listen(port);
+  process.send?.('ready');
   logger.log(`Server listening on http://localhost:${port}/api/v1`);
   logger.log(`Swagger docs at http://localhost:${port}/api/v1/docs`);
 }
