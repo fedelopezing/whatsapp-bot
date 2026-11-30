@@ -125,4 +125,55 @@ describe('Pilot profile qualification', () => {
     expect(reply).toContain('Gracias por escribir a *Puntocode*');
     expect(reply).toContain('¿Cómo te llamás?');
   });
+
+  it('accepts natural chat and call expressions for Puntocode preference', () => {
+    const base = {
+      name: 'Javier',
+      company: 'Ferretería',
+      need: 'Web con pagos online',
+    };
+
+    const byWrite = mergeQualification(
+      'puntocode',
+      base,
+      { preference: 'Que él me escriba' },
+      [
+        {
+          role: 'user',
+          content: 'Que él me escriba',
+          timestamp: '2026-11-30T16:18:00Z',
+        },
+      ],
+    );
+    expect(byWrite.preference).toBe('Que él me escriba');
+    expect(missingQualification('puntocode', byWrite)).toEqual([]);
+
+    const byHere = mergeQualification(
+      'puntocode',
+      base,
+      { preference: 'Prefiero seguir por acá' },
+      [
+        {
+          role: 'user',
+          content: 'Prefiero seguir por acá',
+          timestamp: '2026-11-30T15:59:00Z',
+        },
+      ],
+    );
+    expect(byHere.preference).toBe('Prefiero seguir por acá');
+
+    const byCall = mergeQualification(
+      'puntocode',
+      base,
+      { preference: 'Que me llame' },
+      [
+        {
+          role: 'user',
+          content: 'Que me llame',
+          timestamp: '2026-11-30T16:19:00Z',
+        },
+      ],
+    );
+    expect(byCall.preference).toBe('Que me llame');
+  });
 });

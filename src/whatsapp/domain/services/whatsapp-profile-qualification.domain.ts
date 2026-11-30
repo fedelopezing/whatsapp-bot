@@ -28,7 +28,7 @@ const RANDOM_FIELDS = {
 
 const QUALIFICATION_RULES: Record<PilotProfile, string> = {
   puntocode:
-    'name = nombre del contacto; company = empresa o rubro; need = problema o alcance; preference = elegir explícitamente chat o llamada.',
+    'name = nombre del contacto; company = empresa o rubro; need = problema o alcance; preference = elegir explícitamente chat/WhatsApp (ej. "por acá", "que me escriba") o llamada/reunión.',
   random:
     'product = producto concreto; variant = modelo del equipo, medida para accesorios o aceptación explícita de 13 cm para figuras; personalization = colores, texto u otra preferencia, confirmación de fotos o pedido explícito sin personalizar; location = ciudad, barrio o elección expresa de retiro.',
 };
@@ -196,8 +196,14 @@ export function mergeQualification(
       continue;
     }
     if (key === 'preference') {
-      const wantsChat = /\b(?:chat|whatsapp|mensaje)\b/.test(normalized);
-      const wantsCall = /\b(?:llamada|llamar)\b/.test(normalized);
+      const wantsChat =
+        /\b(?:chat|whatsapp|mensaje|texto|por aca|escrib\w*)\b/.test(
+          normalized,
+        );
+      const wantsCall =
+        /\b(?:llamad\w*|llamar\w*|llam\w+|telefono|reunion|meet|zoom|videollamada)\b/.test(
+          normalized,
+        );
       if (wantsChat === wantsCall) continue;
     }
     updated[key] = candidate;
