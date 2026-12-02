@@ -1,0 +1,25 @@
+{
+  "business": "Puntocode WhatsApp AI Bot Engine · Vertical Inmobiliaria (Gran Asunción)",
+  "unit": "client-month",
+  "price": 39.56,
+  "variable": [
+    {"label": "Costo directo de IA (OpenRouter, hasta 60k resp./mes)", "cost": 5.00},
+    {"label": "Meta Cloud API (1.000 gratis + ~200 msg servicio/utilidad a $0.0113)", "cost": 2.26},
+    {"label": "Soporte humano continuo (~15 min/mes a $12/h)", "cost": 3.00},
+    {"label": "Comisión pasarela/cobro (~3.5%)", "cost": 1.38},
+    {"label": "Onboarding humano amortizado (2.5 h a $12/h en 10 meses)", "cost": 3.00},
+    {"label": "CAC amortizado ($40 por cliente cerrado en 10 meses)", "cost": 4.00}
+  ],
+  "fixed_monthly": [
+    {"label": "Servidor VPS / DB / Backups multi-tenant", "cost": 35.00},
+    {"label": "Dominio, monitoreo y gastos operativos base", "cost": 25.00}
+  ],
+  "startup": [
+    {"label": "Landing page, línea de prueba y material de demo", "cost": 150.00},
+    {"label": "Pauta inicial Meta Ads / prospección Gran Asunción", "cost": 200.00}
+  ],
+  "days_per_month": 1,
+  "capacity_per_day": 60,
+  "plan_per_day": 28,
+  "ramp_per_day": [1, 2, 4, 6, 8, 10, 13, 16, 19, 22, 25, 28]
+}

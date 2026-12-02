@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio de Gs. 150.000 con prueba gratis no es el problema, pero con un equipo de corredores que atienden desde sus celulares personales no me queda claro cómo evita que el cliente reciba después un mensaje de otro número o tenga que repetir todo. Además, cambiar el WhatsApp de la inmobiliaria a la API oficial sin ver cómo queda la trazabilidad por asesor es arriesgar consultas que salen plata.",
+  "objection": "Si el bot solo califica y le pasa el resumen al asesor para que le escriba desde su celular personal, el cliente igual siente que le habla un desconocido y yo sigo sin saber quién respondió ni en qué quedó el lead.",
+  "would_change_my_mind": "Que me asegure una bandeja compartida donde mis asesores tomen la conversación desde el mismo WhatsApp oficial de la inmobiliaria, viendo el historial completo y dejándome trazabilidad de cada lead sin usar números personales.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 650000,
+  "price_too_expensive": 1200000
+}

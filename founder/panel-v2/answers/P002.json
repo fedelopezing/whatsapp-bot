@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Hoy ya nos arreglamos con WhatsApp Business gratis y no quiero sumar otro abono fijo de Gs. 250.000 más IVA al mes si no me garantiza cierres. Además me genera carga tener que actualizar una planilla aparte cuando ya cargamos todo en el CRM y los portales.",
+  "objection": "Pagar un abono mensual fijo más posibles cargos en la tarjeta de Meta Business cuando WhatsApp Business es gratis y los asesores solo cobran comisión si se cierra la operación.",
+  "would_change_my_mind": "Que salga alrededor de Gs. 120.000 al mes o se cobre por visita calificada agendada, y que lea las propiedades directo de nuestro CRM o portales sin mantener otra planilla.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 180000,
+  "price_too_expensive": 250000
+}

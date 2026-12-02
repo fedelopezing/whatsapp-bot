@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pierdo consultas de noche y los fines de semana, pero invierto fuerte en Meta Ads e InfoCasas como para soltarle mis clientes a un bot sin haberlo escuchado responder primero. Si contesta de forma robótica o confunde precios en dólares y guaraníes, el asesor ya recibe un cliente molesto o perdido.",
+  "objection": "Me preocupa que suene a robot genérico y espante a clientes de compra o alquiler, además de no quedar claro cómo lee mi cartera actualizada de propiedades (expensas, cocheras, mascotas, garantías) ni cómo reparte el lead entre mis asesores.",
+  "would_change_my_mind": "Probar primero en un número o propiedad de prueba una conversación real donde responda en español paraguayo natural, maneje bien dólares/guaraníes y derive el lead sin tocar mi WhatsApp principal hasta que yo lo apruebe.",
+  "price_too_cheap": 120000,
+  "price_cheap": 250000,
+  "price_expensive": 600000,
+  "price_too_expensive": 1000000
+}

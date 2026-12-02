@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Si recepción igual tiene que agarrar el pedido y confirmar manualmente en nuestra agenda, no me cierra sumar otro abono fijo todos los meses sin comparar primero cuánto tiempo real ahorra frente a WhatsApp Business o una agenda digital.",
+  "objection": "No veo claro qué tarea concreta le saca de encima a recepción si al final el turno no queda agendado solo y mi equipo igual tiene que responder y cerrar.",
+  "would_change_my_mind": "Ver un comparativo claro de tiempo ahorrado y costo total frente a una agenda digital, o que el asistente ya deje el turno reservado en la agenda sin doble trabajo.",
+  "price_too_cheap": 50000,
+  "price_cheap": 90000,
+  "price_expensive": 150000,
+  "price_too_expensive": 250000
+}

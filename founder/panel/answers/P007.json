@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me serviría que responda cuando estoy en visitas o manejando por Asunción, pero me frena conectar mi número a la API oficial sin saber si pierdo mi WhatsApp Business del celular, y además Gs. 150.000 fijos por mes pesa frente a usarlo gratis.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular y mis chats de todos los días?",
+  "would_change_my_mind": "Que me aclaren y demuestren que no pierdo mi WhatsApp Business del celular al conectarlo, o poder probarlo con un número aparte sin tocar mi línea principal.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 150000,
+  "price_too_expensive": 250000
+}

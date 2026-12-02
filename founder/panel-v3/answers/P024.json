@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Como es un consultorio individual y mi recepcionista tiene tiempo de sobra para contestar, no veo necesidad de meter un bot ahora mismo. Además, aunque me deja tranquilo que los Gs 150.000 ya incluyan todo sin API keys aparte, no me convence cambiar la forma en que manejamos los mensajes sin ver bien cómo funciona el pase a recepción.",
+  "objection": "No queda claro cómo mi recepcionista toma el control de una conversación sin que el bot se meta encima, ni quién exactamente toca o aprueba los cambios de precios para no darle información equivocada a un paciente.",
+  "would_change_my_mind": "Que me muestren en una prueba real con mi recepcionista cómo ella toma el chat al instante desde el mismo flujo y cómo yo mismo controlo o apruebo los precios antes de que salgan al paciente.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 180000,
+  "price_too_expensive": 250000
+}

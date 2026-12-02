@@ -1,0 +1,13 @@
+{
+  "id": "P028",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me sirve no perder consultas cuando estoy en visitas por Asunción, pero desconfío de soltarle mis leads de Meta Ads a un bot antes de ver cómo habla realmente y cómo se actualizan los precios o alquileres ya cerrados.",
+  "objection": "El anuncio no explica cómo se sincronizan los cambios de precio, expensas o propiedades ya alquiladas sin tener que cargar todo dos veces, y si el bot contesta robótico o da un dato viejo pierdo al cliente.",
+  "would_change_my_mind": "Probar primero un número demo en español paraguayo y confirmar que se actualiza solo desde mi CRM o planilla actual sin doble carga.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Si recepción igual tiene que confirmar en la agenda, no me queda claro qué tarea real le saca en hora pico ni cómo el reporte mide qué consultas retomaron y qué pasó con ellas.",
+  "objection": "Me cuesta creer que sin conectarse a nuestra agenda puedan medir qué pedidos se confirmaron y cuáles quedaron colgados, y encima tengo miedo de que un precio desactualizado en el bot nos arme lío con el paciente.",
+  "would_change_my_mind": "Ver un ejemplo real del reporte semanal mostrando el seguimiento consulta por consulta (retomada, confirmada o perdida) y una prueba concreta de cuánto tiempo le ahorró a otra clínica chica.",
+  "price_too_cheap": 60000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A la hora pico la recepción se satura y al cierre siempre me quedan consultas pendientes, pero no voy a conectar el número principal de la clínica sin saber bien cómo va a seguir contestando mi recepcionista en el día a día.",
+  "objection": "Quiero saber qué pasa en la práctica con el número que ya usa la clínica al pasarlo a la API oficial de Meta: si perdemos el historial, si se puede seguir respondiendo desde el celular de recepción como siempre o si nos obliga a usar otro sistema.",
+  "would_change_my_mind": "Que me expliquen y muestren en concreto cómo convive el asistente con el celular actual de recepción usando nuestro mismo número sin cortar la atención ni perder chats.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Necesito resolver urgente los mensajes de noche y fines de semana de Meta Ads e InfoCasas, pero no me meto en algo nuevo si no me queda claro cómo se mantienen al día las propiedades sin duplicar trabajo. Con 3 a 10 asesores, si el bot no se actualiza solo cuando cambia un precio, una expensa o se alquila una unidad, terminamos pasando vergüenza o cargando todo dos veces.",
+  "objection": "No explica cómo toma o actualiza en tiempo real los precios, expensas y propiedades ya alquiladas desde lo que ya usamos sin obligarnos a cargar y mantener el inventario en dos lugares.",
+  "would_change_my_mind": "Que sincronice automáticamente nuestro inventario desde InfoCasas, nuestro CRM o una sola planilla compartida para que cualquier cambio de precio o propiedad alquilada se refleje al instante sin doble carga.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 600000,
+  "price_too_expensive": 1200000
+}

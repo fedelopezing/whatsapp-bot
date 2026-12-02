@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Como agente independiente, pagar Gs. 250.000 más IVA fijos todos los meses por un paquete pensado para hasta cinco asesores me resulta caro frente a usar WhatsApp Business gratis con respuestas rápidas.",
+  "objection": "El costo mensual fijo se suma a mi pauta de Meta Ads sin garantizar cierres, y aunque dicen que se actualiza desde una planilla, si ya cargo avisos en InfoCasas y Clasipar igual siento que tengo que mantener otra lista al día.",
+  "would_change_my_mind": "Un plan individual mucho más económico para un solo agente (alrededor de Gs. 100.000 al mes) o que tome los cambios directo de mis portales sin planilla extra.",
+  "price_too_cheap": 40000,
+  "price_cheap": 100000,
+  "price_expensive": 180000,
+  "price_too_expensive": 250000
+}

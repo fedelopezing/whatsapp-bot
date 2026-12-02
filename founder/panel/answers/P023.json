@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mi número está impreso en todos nuestros carteles y portales, y no me arriesgo a conectarlo a una herramienta nueva sin ver primero que no me va a generar problemas con WhatsApp ni inventar precios o expensas a un cliente. Además, con WhatsApp Business gratis y mis asesores ya nos venimos arreglando.",
+  "objection": "Que al conectar mi número principal pierda el control de las conversaciones en el teléfono o que la IA se confunda entre dólares, guaraníes y expensas y pase un dato equivocado.",
+  "would_change_my_mind": "Probarlo primero con un número secundario solo para campañas nuevas y verificar con una inmobiliaria colega de Asunción que el bot jamás inventa precios ni bloquea la línea.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio es muy accesible y sé que estoy perdiendo plata de Meta Ads a la noche, pero no me animo a conectar el número que tengo impreso en todos mis carteles y portales a un sistema nuevo sin haberlo visto funcionando antes. Tampoco me queda claro cómo cinco asesores en la calle van a retomar el chat desde el mismo WhatsApp sin pisarse o terminar escribiendo desde sus números personales.",
+  "objection": "Mi número principal está en carteles, InfoCasas y Clasipar: el riesgo de que Meta me restrinja la línea o de que el traspaso al asesor falle y el cliente tenga que repetir todo pesa mucho más que lo que cuesta el servicio.",
+  "would_change_my_mind": "Ver andando en vivo el sistema en otra inmobiliaria de Gran Asunción con varios asesores atendiendo desde el mismo número sin bloqueos, o probarlo primero un mes solo con un número secundario exclusivo para pauta antes de tocar mi línea principal.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 550000,
+  "price_too_expensive": 900000
+}

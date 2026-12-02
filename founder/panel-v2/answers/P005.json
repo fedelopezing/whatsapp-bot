@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Aunque prometen cero doble carga, en la práctica tengo que mantener actualizada una planilla aparte cada vez que cambia un precio o se alquila una propiedad que ya cargo en mi CRM. Con 30 o más propiedades moviéndose, nadie de mi equipo va a actualizar dos lugares al mismo tiempo.",
+  "objection": "Si ya pago y cargo todo mi inventario en mi CRM inmobiliario (Tokko/Wasi/2clics/KiteProp), usar una planilla paralela sigue siendo doble trabajo y un riesgo de pasar precios viejos cuando alguien se olvide de editar el Excel.",
+  "would_change_my_mind": "Que se conecte directo al feed XML o API de mi CRM actual para tomar precios y disponibilidad automáticamente sin tener que mantener ninguna planilla aparte.",
+  "price_too_cheap": 150000,
+  "price_cheap": 250000,
+  "price_expensive": 500000,
+  "price_too_expensive": 800000
+}

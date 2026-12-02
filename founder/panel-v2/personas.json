@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Andre",
+  "age": 35,
+  "segment": "Broker con 3-10 asesores",
+  "income": 99000,
+  "behaviour": "Cauteloso con su número",
+  "behaviour_how": "Tiene su número impreso en carteles y portales; teme bloqueos de Meta o que el bot invente precios o expensas.",
+  "objection": "¿Cómo se actualizan los precios, expensas o propiedades ya alquiladas sin cargar todo dos veces?",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P002",
+  "name": "Felix",
+  "age": 30,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 49000,
+  "behaviour": "Sensible al precio",
+  "behaviour_how": "Compara cada abono mensual contra usar WhatsApp Business gratis o pagar comisiones solo cuando se cierra.",
+  "objection": "Ya usamos WhatsApp Business gratis o nuestro CRM actual y nos arreglamos.",
+  "habit": "tus propiedades tienen precios en dólares o guaraníes, expensas, requisitos de garantía, mascotas y cochera"
+ },
+ {
+  "id": "P003",
+  "name": "Ivy",
+  "age": 35,
+  "segment": "Agente independiente con pauta en Meta Ads",
+  "income": 22000,
+  "behaviour": "Ya usa CRM inmobiliario",
+  "behaviour_how": "Usa Tokko, 2clics, Wasi o KiteProp y rechaza cualquier herramienta que lo obligue a cargar propiedades dos veces.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular?",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P004",
+  "name": "Dev",
+  "age": 41,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 48000,
+  "behaviour": "Escéptico de la IA",
+  "behaviour_how": "Cree que los bots suenan robóticos, no entienden español paraguayo (voseo) y espantan a compradores.",
+  "objection": "Gs. 150.000/mes suena muy barato, ¿hay costos ocultos por mensajes de Meta?",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P005",
+  "name": "Kofi",
+  "age": 52,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 91000,
+  "behaviour": "Ya usa CRM inmobiliario",
+  "behaviour_how": "Usa Tokko, 2clics, Wasi o KiteProp y rechaza cualquier herramienta que lo obligue a cargar propiedades dos veces.",
+  "objection": "Gs. 150.000/mes suena muy barato, ¿hay costos ocultos por mensajes de Meta?",
+  "habit": "recibís consultas de Meta Ads e InfoCasas a las 22:00 o los domingos mientras estás con tu familia"
+ },
+ {
+  "id": "P006",
+  "name": "Finn",
+  "age": 42,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 88000,
+  "behaviour": "Sensible al precio",
+  "behaviour_how": "Compara cada abono mensual contra usar WhatsApp Business gratis o pagar comisiones solo cuando se cierra.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente tiene que repetir todo o recibe mensaje de otro número.",
+  "habit": "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+ },
+ {
+  "id": "P007",
+  "name": "Julian",
+  "age": 29,
+  "segment": "Broker con 3-10 asesores",
+  "income": 114000,
+  "behaviour": "Urgido por leads perdidos",
+  "behaviour_how": "Invierte en Meta Ads e InfoCasas pero pierde consultas de noche y fines de semana por demora en responder.",
+  "objection": "Un bot robótico va a espantar a mis clientes que buscan comprar o alquilar.",
+  "habit": "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+ },
+ {
+  "id": "P008",
+  "name": "Oscar",
+  "age": 38,
+  "segment": "Agente independiente con pauta en Meta Ads",
+  "income": 24000,
+  "behaviour": "Cauteloso con su número",
+  "behaviour_how": "Tiene su número impreso en carteles y portales; teme bloqueos de Meta o que el bot invente precios o expensas.",
+  "objection": "Un bot robótico va a espantar a mis clientes que buscan comprar o alquilar.",
+  "habit": "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+ },
+ {
+  "id": "P009",
+  "name": "Adrian",
+  "age": 54,
+  "segment": "Agente independiente con pauta en Meta Ads",
+  "income": 33000,
+  "behaviour": "Urgido por leads perdidos",
+  "behaviour_how": "Invierte en Meta Ads e InfoCasas pero pierde consultas de noche y fines de semana por demora en responder.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente tiene que repetir todo o recibe mensaje de otro número.",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P010",
+  "name": "Marcus",
+  "age": 27,
+  "segment": "Agente independiente con pauta en Meta Ads",
+  "income": 20000,
+  "behaviour": "Sensible al precio",
+  "behaviour_how": "Compara cada abono mensual contra usar WhatsApp Business gratis o pagar comisiones solo cuando se cierra.",
+  "objection": "¿Cómo se actualizan los precios, expensas o propiedades ya alquiladas sin cargar todo dos veces?",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P011",
+  "name": "Omar",
+  "age": 50,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 77000,
+  "behaviour": "Cauteloso con su número",
+  "behaviour_how": "Tiene su número impreso en carteles y portales; teme bloqueos de Meta o que el bot invente precios o expensas.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente tiene que repetir todo o recibe mensaje de otro número.",
+  "habit": "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+ },
+ {
+  "id": "P012",
+  "name": "Grace",
+  "age": 53,
+  "segment": "Broker con 3-10 asesores",
+  "income": 136000,
+  "behaviour": "Líder de equipo disperso",
+  "behaviour_how": "Maneja 3 a 10 corredores que atienden desde sus celulares personales y pierde trazabilidad de los leads.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente tiene que repetir todo o recibe mensaje de otro número.",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P013",
+  "name": "Emil",
+  "age": 40,
+  "segment": "Agente independiente con pauta en Meta Ads",
+  "income": 29000,
+  "behaviour": "Urgido por leads perdidos",
+  "behaviour_how": "Invierte en Meta Ads e InfoCasas pero pierde consultas de noche y fines de semana por demora en responder.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente tiene que repetir todo o recibe mensaje de otro número.",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ },
+ {
+  "id": "P014",
+  "name": "Gabriel",
+  "age": 56,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 57000,
+  "behaviour": "Líder de equipo disperso",
+  "behaviour_how": "Maneja 3 a 10 corredores que atienden desde sus celulares personales y pierde trazabilidad de los leads.",
+  "objection": "Un bot robótico va a espantar a mis clientes que buscan comprar o alquilar.",
+  "habit": "tus propiedades tienen precios en dólares o guaraníes, expensas, requisitos de garantía, mascotas y cochera"
+ },
+ {
+  "id": "P015",
+  "name": "Rosa",
+  "age": 30,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 87000,
+  "behaviour": "Cauteloso con su número",
+  "behaviour_how": "Tiene su número impreso en carteles y portales; teme bloqueos de Meta o que el bot invente precios o expensas.",
+  "objection": "Gs. 150.000/mes suena muy barato, ¿hay costos ocultos por mensajes de Meta?",
+  "habit": "recibís consultas de Meta Ads e InfoCasas a las 22:00 o los domingos mientras estás con tu familia"
+ },
+ {
+  "id": "P016",
+  "name": "Mateo",
+  "age": 47,
+  "segment": "Dueño de inmobiliaria chica/mediana",
+  "income": 41000,
+  "behaviour": "Escéptico de la IA",
+  "behaviour_how": "Cree que los bots suenan robóticos, no entienden español paraguayo (voseo) y espantan a compradores.",
+  "objection": "Ya usamos WhatsApp Business gratis o nuestro CRM actual y nos arreglamos.",
+  "habit": "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+ },
+ {
+  "id": "P017",
+  "name": "Luca",
+  "age": 40,
+  "segment": "Broker con 3-10 asesores",
+  "income": 166000,
+  "behaviour": "Ya usa CRM inmobiliario",
+  "behaviour_how": "Usa Tokko, 2clics, Wasi o KiteProp y rechaza cualquier herramienta que lo obligue a cargar propiedades dos veces.",
+  "objection": "Ya usamos WhatsApp Business gratis o nuestro CRM actual y nos arreglamos.",
+  "habit": "recibís consultas de Meta Ads e InfoCasas a las 22:00 o los domingos mientras estás con tu familia"
+ },
+ {
+  "id": "P018",
+  "name": "Priya",
+  "age": 29,
+  "segment": "Agente independiente con pauta en Meta Ads",
+  "income": 26000,
+  "behaviour": "Urgido por leads perdidos",
+  "behaviour_how": "Invierte en Meta Ads e InfoCasas pero pierde consultas de noche y fines de semana por demora en responder.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular?",
+  "habit": "tus propiedades tienen precios en dólares o guaraníes, expensas, requisitos de garantía, mascotas y cochera"
+ },
+ {
+  "id": "P019",
+  "name": "Hana",
+  "age": 44,
+  "segment": "Broker con 3-10 asesores",
+  "income": 113000,
+  "behaviour": "Escéptico de la IA",
+  "behaviour_how": "Cree que los bots suenan robóticos, no entienden español paraguayo (voseo) y espantan a compradores.",
+  "objection": "Ya usamos WhatsApp Business gratis o nuestro CRM actual y nos arreglamos.",
+  "habit": "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+ },
+ {
+  "id": "P020",
+  "name": "Idris",
+  "age": 31,
+  "segment": "Broker con 3-10 asesores",
+  "income": 154000,
+  "behaviour": "Ya usa CRM inmobiliario",
+  "behaviour_how": "Usa Tokko, 2clics, Wasi o KiteProp y rechaza cualquier herramienta que lo obligue a cargar propiedades dos veces.",
+  "objection": "Un bot robótico va a espantar a mis clientes que buscan comprar o alquilar.",
+  "habit": "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante"
+ }
+]

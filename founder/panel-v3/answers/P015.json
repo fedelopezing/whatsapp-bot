@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Por más que en horas pico se junte gente y al cierre revise lo que quedó pendiente, siento que mi recepcionista todavía se arregla bien con el WhatsApp. Para una clínica chica como la mía no veo la necesidad de meter un bot ahora mismo.",
+  "objection": "Aunque digan que es llave en mano, igual tengo que juntar precios, horarios y explicarle a mi recepcionista cómo confirmar después, y me da cosa pagar todos los meses por algo que ella ya cubre.",
+  "would_change_my_mind": "Darme cuenta de que en serio estamos perdiendo pacientes al mediodía o de noche porque nadie responde a tiempo, y que armen todo directo sin que mi equipo tenga que hacer nada.",
+  "price_too_cheap": 60000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

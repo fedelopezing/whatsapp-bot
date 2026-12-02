@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pago pauta en Meta Ads de mi bolsillo y no me animo a poner un bot que suene robótico y me espante interesados antes de hablar conmigo. Además, por más que digan que habla en español paraguayo y pasa un resumen, no me queda claro si sigo la charla en el mismo hilo o si el cliente termina recibiendo un mensaje desde otro número.",
+  "objection": "Si el bot deriva el contacto a mi celular y yo le tengo que escribir desde otro número, el cliente desconfía o siente que tiene que repetir todo de vuelta, y ahí pierdo un lead que ya pagué en pauta.",
+  "would_change_my_mind": "Probarlo en vivo viendo cómo responde con voseo real preguntas de expensas, garantía, mascotas y precios en dólares o guaraníes, y comprobar que al tomar el control le respondo al cliente en el mismo chat de WhatsApp sin cambiar de número.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 300000,
+  "price_too_expensive": 500000
+}

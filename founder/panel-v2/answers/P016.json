@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Por más que prometan voseo paraguayo y datos exactos, desconfío de meter un bot de IA en el WhatsApp principal de la inmobiliaria; hoy con WhatsApp Business gratis y nuestro CRM nos arreglamos sin arriesgar que una respuesta fría o robótica nos espante a un comprador.",
+  "objection": "Que el bot suene artificial o no entienda los modismos y vueltas típicas del cliente de acá (consultas por financiación propia, señas, zonas) y termine quemando un lead caro de Meta Ads antes de que lo atienda un asesor humano.",
+  "would_change_my_mind": "Probarlo en vivo hablando como un cliente real de Asunción sobre mis propios avisos —en un número de prueba aparte— y ver que de verdad contesta natural, sin sonar a bot, y que otro colega del rubro ya lo esté usando sin quejas.",
+  "price_too_cheap": 80000,
+  "price_cheap": 180000,
+  "price_expensive": 350000,
+  "price_too_expensive": 550000
+}

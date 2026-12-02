@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Antes de poner un asistente automático en el WhatsApp del consultorio necesito comparar bien costos y funciones frente a WhatsApp Business y una agenda digital. Además, no me cierra depender de una actualización de precios 'en el día' cuando los montos tienen que coincidir siempre con la ficha vigente.",
+  "objection": "Me preocupa que responda un precio viejo a un paciente o que se pierda alguna solicitud de turno al pasarla a recepción en horas pico.",
+  "would_change_my_mind": "Tener un comparativo claro de costo total frente a agenda digital y WhatsApp Business, y poder verificar o cambiar los precios al instante sin esperar al soporte.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 220000,
+  "price_too_expensive": 350000
+}

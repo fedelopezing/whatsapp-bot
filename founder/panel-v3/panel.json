@@ -1,0 +1,101 @@
+{
+ "n": 50,
+ "seed": 42,
+ "customer": {
+  "business": "Puntocode · recepción por WhatsApp para clínicas odontológicas",
+  "target": "Dueños y administradores con capacidad de decidir sobre un piloto de recepción de WhatsApp en clínicas odontológicas de Gran Asunción. Los ingresos de la tarjeta son personales, anuales y expresados en USD equivalentes. Son supuestos para la simulación y el pago se decide con el presupuesto del consultorio. Respondé en español paraguayo natural. Las cuatro respuestas de precio se refieren al abono mensual base en guaraníes, sin costo de configuración (alta Gs 0).",
+  "where": "Villa Elisa y Asunción, Paraguay",
+  "age": [
+   28,
+   62
+  ],
+  "segments": [
+   {
+    "name": "Consultorio individual con recepción holgada",
+    "share": 0.3,
+    "income": [
+     8000,
+     18000
+    ]
+   },
+   {
+    "name": "Clínica pequeña con recepción saturada en horas pico",
+    "share": 0.3,
+    "income": [
+     12000,
+     28000
+    ]
+   },
+   {
+    "name": "Clínica con campañas y consultas fuera de horario",
+    "share": 0.25,
+    "income": [
+     16000,
+     38000
+    ]
+   },
+   {
+    "name": "Clínica con agenda digital y un proceso consolidado",
+    "share": 0.15,
+    "income": [
+     18000,
+     45000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Cuida la caja",
+    "share": 0.2,
+    "how": "Compara el primer pago con los gastos de la clínica y exige que el abono tenga un beneficio recurrente."
+   },
+   {
+    "name": "Prioriza al equipo actual",
+    "share": 0.2,
+    "how": "Consulta primero a recepción y rechaza herramientas que le suman pasos."
+   },
+   {
+    "name": "Pide resultados medibles",
+    "share": 0.2,
+    "how": "Solo aprueba un piloto si puede medir qué consultas retomó recepción y qué pasó con ellas."
+   },
+   {
+    "name": "Compara software y servicio",
+    "share": 0.15,
+    "how": "Pide comparar agenda digital, WhatsApp Business y servicio gestionado. Mira el costo total."
+   },
+   {
+    "name": "Prefiere delegar el alta",
+    "share": 0.15,
+    "how": "Paga para que le configuren y prueben el flujo si el esfuerzo del equipo al empezar es bajo."
+   },
+   {
+    "name": "Prioriza control de los mensajes",
+    "share": 0.1,
+    "how": "Necesita ver quién actualiza precios y cómo recepción toma una conversación."
+   }
+  ],
+  "objections": [
+   "Mi recepcionista se encarga de eso y le da el tiempo de sobra.",
+   "Quiero saber qué pasa con el número que ya usa la clínica.",
+   "Ya tengo una agenda digital o uso las respuestas rápidas de WhatsApp.",
+   "Si recepción igual tiene que confirmar, necesito ver qué tarea le ahorra.",
+   "El primer pago tiene que justificarse con los turnos que podamos recuperar.",
+   "Me preocupa que responda un precio viejo o que se pierda una solicitud.",
+   "Quiero saber si el costo de la IA (los US$5 de la API key) ya viene incluido en el abono o se paga aparte."
+  ],
+  "habits": [
+   "revisás las solicitudes que quedaron pendientes al cierre",
+   "pedís a recepción que pruebe un flujo antes de aprobar un cambio",
+   "mirás los gastos recurrentes al cerrar cada mes",
+   "confirmás que los precios publicados coincidan con la ficha vigente",
+   "llevás los turnos en una agenda que ya usa todo el equipo"
+  ],
+  "source_notes": [
+   "Segmento, precios y alcance: founder/idea.md y founder/pricing.md.",
+   "Alternativas y preguntas de compra: founder/competitors.md. No se halló un corpus comparable de reseñas negativas.",
+   "La objeción sobre la recepcionista fue aportada por el fundador como ejemplo. Las demás objeciones, edades, rangos, hábitos y cuotas son hipótesis y no describen personas ni clínicas reales."
+  ]
+ },
+ "pitch": "Puntocode · Piloto \"Cero Turnos Perdidos\" para clínicas odontológicas de Gran Asunción (API oficial de Meta, sin riesgo de bloqueo por QR).\nConfiguramos todo llave en mano con tus precios fijos y horarios: el asistente responde al instante las 24 horas (mediodía, noches y fines de semana), filtra preguntas repetidas y entrega a recepción el pedido de turno listo para confirmar en su agenda actual, sin cambiar de sistema ni perder el manejo de tu número.\nIncluye hasta 60.000 respuestas/mes (todo incluido en guaraníes, sin API keys ni cobros sorpresa), reporte semanal de consultas y turnos recuperados, y actualización de precios por WhatsApp en el día.\nProbás 14 días gratis con tu recepción: si no te ahorra trabajo o no te convence, no pagás nada. Si seguís, el abono es de Gs 150.000/mes todo incluido, sin costo de configuración (alta Gs 0) y sin permanencia.\nPedí activar tu prueba de 14 días con tus precios reales por el WhatsApp de Puntocode."
+}

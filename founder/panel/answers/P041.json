@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Aunque me serviría muchísimo dejar de contestar mensajes a las diez de la noche o los domingos, no conecto el número de mi inmobiliaria si no sé qué pasa con mi WhatsApp Business del celular y si el bot de verdad suena natural y no espanta clientes.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular? Además desconfío de que la IA entienda bien nuestro voseo paraguayo y me queme leads caros de Meta Ads e InfoCasas.",
+  "would_change_my_mind": "Que me aclaren cómo sigue funcionando mi WhatsApp Business en el celular sin perder el acceso diario y poder charlar con una demo real en paraguayo antes de conectar mi línea.",
+  "price_too_cheap": 50000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 900000
+}

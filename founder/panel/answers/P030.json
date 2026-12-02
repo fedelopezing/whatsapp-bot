@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Aunque pierdo consultas de noche y fines de semana en Meta Ads e InfoCasas, no me animo a conectar el WhatsApp de la inmobiliaria a un bot sin comprobar primero cómo responde en la práctica. Por Gs. 150.000 al mes hasta me genera duda de que sea un sistema demasiado básico que termine espantando a un cliente que busca comprar o alquilar.",
+  "objection": "Que un bot robótico o impreciso con precios en dólares o guaraníes, expensas, cocheras o garantías espante a los interesados por los que ya pagué en pauta, y no ver claro cómo deriva entre mis asesores sin desordenar nuestro WhatsApp.",
+  "would_change_my_mind": "Probar primero una demo real cargada con dos o tres propiedades mías y poder activarlo solo en horario nocturno o fines de semana antes de conectarlo a la línea principal.",
+  "price_too_cheap": 150000,
+  "price_cheap": 300000,
+  "price_expensive": 700000,
+  "price_too_expensive": 1200000
+}

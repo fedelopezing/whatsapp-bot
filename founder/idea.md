@@ -1,0 +1,7 @@
+# Puntocode WhatsApp AI Bot Engine · Vertical Inmobiliaria
+
+- **Qué es.** Bot de WhatsApp con IA sobre la API oficial de Meta que responde las 24 horas en español paraguayo preguntas frecuentes de propiedades (precio, expensas, ubicación, requisitos, mascotas, cochera), califica al interesado (zona, presupuesto, compra o alquiler, fecha de visita) y deriva el lead listo al asesor correspondiente.
+- **Para quién.** Inmobiliarias, desarrolladoras y corredores de propiedades en Gran Asunción / Paraguay que captan consultas por WhatsApp desde Meta Ads (Click-to-WhatsApp), Instagram o portales inmobiliarios (InfoCasas, Clasipar).
+- **Qué vende y a qué precio.** Implementación inicial (conexión a API oficial de Meta, carga de catálogo/reglas y derivación a asesores) más abono mensual fijo por inmobiliaria (tenant). El precio comercial todavía está por definir (la referencia de mercado en `founder/competitors.md` va de US$35,99/mes a US$149/mes).
+- **Dónde y cómo se entrega.** Servicio prestado desde Gran Asunción (Villa Elisa / Asunción) sobre un servidor centralizado multi-tenant con la Cloud API oficial de Meta, sin emuladores ni conexiones no oficiales por QR.
+- **Presupuesto y restricciones.** Costo directo de IA de ~US$5/mes por tenant para hasta 60.000 respuestas mensuales. Atención entrante basada en información aprobada por la inmobiliaria y derivación humana al asesor cuando el interesado califica o pide visita.

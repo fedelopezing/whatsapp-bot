@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoy mis corredores ya atienden con WhatsApp Business gratis desde sus celulares y aunque perdemos algo de control, no quiero meter otro sistema si no sé cómo se mantiene actualizado ni cómo cambia la rutina del equipo.",
+  "objection": "No me queda claro cómo el bot va a saber en tiempo real qué propiedad sigue disponible, qué expensas tiene o qué requisitos pide cada dueño sin que yo o mis corredores tengamos que cargarlo todo a mano, y me preocupa que el cliente se aburra hablando con una IA.",
+  "would_change_my_mind": "Ver en vivo en 10 minutos cómo toma automáticamente mis publicaciones de InfoCasas o mi CRM actual sin carga manual y deriva el contacto directo al WhatsApp personal de cada corredor con un panel simple donde yo vea todos los leads.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

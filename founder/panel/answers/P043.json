@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No me arriesgo a poner un bot frente a compradores serios sin ver antes cómo responde en la práctica; si suena robótico o no entiende nuestro trato, me quema leads que cuestan caro. Además, Gs. 150.000 por mes todo incluido con API oficial de Meta me suena demasiado barato y temo que después aparezcan cobros aparte por conversación.",
+  "objection": "Desconfío de que la IA entienda el voseo paraguayo sin espantar clientes y me hace ruido que por Gs. 150.000 al mes cubran hasta 60.000 respuestas sin costos ocultos de Meta.",
+  "would_change_my_mind": "Probarlo primero en un número de prueba con conversaciones reales de propiedades nuestras y tener por escrito que Meta no nos va a facturar cargos extra aparte del abono.",
+  "price_too_cheap": 150000,
+  "price_cheap": 300000,
+  "price_expensive": 750000,
+  "price_too_expensive": 1500000
+}

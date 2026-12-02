@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoy ya nos arreglamos con WhatsApp Business gratis y nuestro CRM, así que no veo urgente sumar otra herramienta solo para contestar consultas. Además, mis corredores trabajan desde sus celulares personales y cambiar esa rutina para todo el equipo me genera más fricción que certeza.",
+  "objection": "Me preocupa que la IA responda mal sobre propiedades específicas o suene robótica con clientes de tickets altos, y que al derivar igual perdamos el seguimiento si el asesor sigue atendiendo desde su WhatsApp personal.",
+  "would_change_my_mind": "Ver en una demo cómo se integra sin cortar el flujo de trabajo de mis asesores y comprobar que realmente me da trazabilidad de cada lead que entra por InfoCasas o Meta Ads sin costo oculto de Meta.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 850000
+}

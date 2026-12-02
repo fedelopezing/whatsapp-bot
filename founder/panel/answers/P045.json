@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Por más que el precio sea bajo y tenga prueba gratis, no me arriesgo a poner un bot en el WhatsApp de la inmobiliaria y que espante clientes que nos cuestan caros en pauta e InfoCasas. Todos dicen que suenan naturales hasta que el cliente pregunta algo con modismos de acá y el bot responde cualquier cosa.",
+  "objection": "Un bot robótico que no entienda bien el voseo ni las vueltas del cliente paraguayo va a enfriar al interesado antes de que uno de mis asesores pueda atenderlo.",
+  "would_change_my_mind": "Probarlo yo mismo chateando por WhatsApp con casos reales difíciles y ver que un colega broker de Asunción ya lo usa sin quejas de clientes.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 900000
+}

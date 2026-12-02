@@ -1,0 +1,13 @@
+{
+  "id": "P047",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me cierra que los Gs 150.000 ya incluyan todo sin API key aparte, pero no voy a conectar el WhatsApp de mis campañas sin ver primero cómo recepción toma un chat en vivo y quién puede cambiar los precios.",
+  "objection": "Dicen que no perdemos el manejo del número y que actualizan precios por WhatsApp, pero no explican cómo hace recepción para agarrar la conversación cuando hace falta ni quién tiene permiso para autorizar cambios de tarifa.",
+  "would_change_my_mind": "Ver en una demo corta exactamente cómo recepción interviene en un chat sin que el bot se cruce y confirmar que solo mi número autorizado puede aprobar cambios de precios.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 300000,
+  "price_too_expensive": 450000
+}

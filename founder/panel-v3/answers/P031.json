@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Tengo un consultorio individual y mi recepción está holgada, así que hoy ya respondemos los mensajes sin perder turnos y no necesito sumar otro gasto fijo mensual. Valoro que aclaren que el uso de la IA viene incluido sin API key aparte, pero igual no me cierra pagar Gs 150.000 por algo que no me hace falta.",
+  "objection": "No me convence si el reporte semanal realmente me va a dejar medir qué consulta retomó recepción y si terminó en turno o en nada, además de que tengo que estar seguro de que nunca responda un precio distinto al de mi ficha vigente.",
+  "would_change_my_mind": "Ver en la prueba que entran consultas de noche o fines de semana que hoy se están perdiendo y un reporte que trace cada consulta retomada por recepción hasta su resultado final.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 130000,
+  "price_too_expensive": 180000
+}

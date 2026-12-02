@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Pago pauta en Meta Ads para conseguir cada consulta y me da miedo que un bot robótico espante al cliente justo en el primer contacto. Además, dice que no me obliga a cambiar de CRM, pero no aclara si se conecta directo con mi CRM actual o si igual tendría que cargar mis propiedades dos veces.",
+  "objection": "Que el asistente suene artificial con clientes que buscan comprar o alquilar y me haga perder leads caros, sumado al riesgo de tener que duplicar la carga de propiedades que ya tengo en mi CRM.",
+  "would_change_my_mind": "Ver en una demo real con mis propios avisos que responde natural como un asesor humano y que toma fichas y precios directo desde mi CRM (Tokko, Wasi, 2clics o KiteProp) sin cargar nada dos veces.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

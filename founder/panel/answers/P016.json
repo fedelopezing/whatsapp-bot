@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mi número de WhatsApp está impreso en todos mis carteles y portales, y no me animo a conectarlo a un bot nuevo sin saber si puedo seguir usando mi teléfono normal o si la IA va a terminar pasando mal un precio o una expensa. Además, con WhatsApp Business gratis y mi CRM actual mal que mal nos venimos arreglando.",
+  "objection": "Me da desconfianza tocar mi número principal por miedo a perder el control de mis chats en el celular o que el bot invente datos de una propiedad y me haga quedar mal con un cliente.",
+  "would_change_my_mind": "Probar primero con un número secundario de prueba o ver en vivo con un colega de otra inmobiliaria que no se pierde la app de WhatsApp Business y que las respuestas salen exactas de mi planilla o CRM.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

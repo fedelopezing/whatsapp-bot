@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Antes de tocar el WhatsApp de la clínica tengo que consultarle primero a recepción, y me da miedo que el asistente pase un precio desactualizado o se pierda algún pedido de turno. Si encima tenemos que estar avisando cambios de precios por mensaje, siento que suma un paso más al equipo.",
+  "objection": "Me preocupa que responda un precio viejo si justo ajustamos algo en el día o que una solicitud de paciente quede colgada sin entrar a nuestra agenda.",
+  "would_change_my_mind": "Que me muestren en vivo junto con mi recepcionista cómo actualizamos un precio al instante nosotras mismas y cómo queda registrado cada pedido para no perder ni un turno.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

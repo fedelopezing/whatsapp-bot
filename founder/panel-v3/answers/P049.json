@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya le pago sueldo a mi recepcionista y, aunque en horas pico se junte trabajo, ella se encarga del WhatsApp y le da el tiempo. Prefiero cuidar la caja antes que sumar otro abono fijo de Gs 150.000 todos los meses por algo que hoy ya cubrimos.",
+  "objection": "No estoy convencida de que realmente recupere turnos perdidos que justifiquen un gasto mensual recurrente, y me da cosa que pase algún precio mal si no lo reviso encima.",
+  "would_change_my_mind": "Ver en la clínica que de verdad se pierden pacientes al mediodía o a la noche y que el reporte semanal muestre turnos concretos que paguen de sobra el abono.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 150000,
+  "price_too_expensive": 250000
+}

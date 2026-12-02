@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Como trabajo independiente y ya pago pauta en Meta Ads, trato de no sumar abonos mensuales fijos cuando hoy me arreglo con WhatsApp Business gratis y respondo apenas salgo de una visita. Aunque Gs. 150.000 no es una locura, prefiero pagar por resultados o cierres antes que asumir otro costo fijo todos los meses.",
+  "objection": "Ya uso WhatsApp Business sin costo y me cuesta justificar un abono mensual fijo, además de que como trabajo sola me da miedo que un bot suene frío y me haga perder consultas por las que ya pagué pauta.",
+  "would_change_my_mind": "Que me asegure con hechos que recupera leads que hoy pierdo mientras manejo o estoy en visitas —con un abono más chico de entrada, alrededor de Gs. 90.000/mes, o viendo primero en una demo real que agenda visitas sin sonar robótico.",
+  "price_too_cheap": 50000,
+  "price_cheap": 90000,
+  "price_expensive": 150000,
+  "price_too_expensive": 250000
+}

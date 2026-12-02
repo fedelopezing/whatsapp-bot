@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Aunque perdemos consultas fuera de horario cuando corren las campañas, no voy a tocar el WhatsApp principal de la clínica sin saber exactamente cómo queda funcionando ni sin hablar primero con recepción. Si al equipo le suma una pantalla más o le complica la carga en su agenda de siempre, prefiero no arriesgar la operación diaria.",
+  "objection": "Quiero saber qué pasa exactamente con el número que ya usa la clínica al conectarlo a la API oficial de Meta; me preocupa que recepción pierda el WhatsApp que ya maneja o tenga que hacer pasos extra para pasar los pedidos a nuestra agenda.",
+  "would_change_my_mind": "Que me muestren junto con mi recepcionista cómo sigue operando el mismo número en la clínica sin perder control ni sumar tareas extra a su rutina actual.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

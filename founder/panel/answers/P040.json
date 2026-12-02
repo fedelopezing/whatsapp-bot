@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Invierto todos los meses en Meta Ads e InfoCasas y pierdo plata cuando entran consultas de noche o fines de semana mientras estoy en visitas o manejando por Asunción. Con alta Gs. 0, 14 días gratis y sin cambiar mi CRM actual, por Gs. 150.000 al mes me cierra para dejar de perder esos leads.",
+  "objection": "De entrada pienso que con WhatsApp Business gratis y el CRM ya nos arreglamos, y me preocupa que al pasar a la API oficial de Meta perdamos la comodidad de usar el WhatsApp en el celular o que el bot pase un precio o disponibilidad desactualizada.",
+  "would_change_my_mind": "Si conectar la API de Meta nos impide seguir contestando rápido desde el celular o si el bot no actualiza al día qué propiedades ya se alquilaron o vendieron, no lo pago.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 850000
+}

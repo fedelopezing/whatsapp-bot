@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Mi recepción trabaja tranquila con nuestra agenda digital y las respuestas rápidas de WhatsApp, así que no siento que estemos perdiendo turnos. Al cierre igual reviso lo que quedó pendiente y con eso nos manejamos bien.",
+  "objection": "Por más que digan que no cambia mi sistema, igual le suma un paso a recepción tener que controlar y confirmar pedidos filtrados por un bot, y antes de meter nada nuevo le consultaría primero a mi equipo.",
+  "would_change_my_mind": "Que mi recepcionista me pida ayuda porque se ve desbordada fuera de horario y que el bot no le agregue tareas de revisión.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 150000,
+  "price_too_expensive": 220000
+}

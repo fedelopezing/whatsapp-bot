@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Hoy mi recepcionista ya se encarga de contestar el WhatsApp y al cierre del día yo misma reviso lo que quedó pendiente, así que no veo la urgencia de sumar un asistente. Aparte, solo aprobaría un piloto si puedo medir con claridad qué consultas retomó recepción y qué pasó con cada una.",
+  "objection": "Siento que a mi recepcionista le da el tiempo de sobra para cubrir los mensajes y no me queda claro cómo el reporte semanal demuestra qué retomó ella y qué terminó realmente en turno confirmado.",
+  "would_change_my_mind": "Que me muestren un ejemplo real del reporte con el seguimiento de qué consultas retomó recepción y en qué terminaron, y comprobar que realmente estamos perdiendo turnos al mediodía o fuera de horario.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

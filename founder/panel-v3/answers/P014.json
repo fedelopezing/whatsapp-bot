@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Tengo consultas de campañas fuera de horario y me sirve delegar el alta, pero así de entrada no me animo a soltarle mi WhatsApp principal sin estar segura de que no va a pasar un precio desactualizado ni dejar colgada una solicitud. Cuando pagás pauta, perder un paciente o darle mal un monto te sale mucho más caro que el abono.",
+  "objection": "Me preocupa que cambiemos una promo o arancel y el asistente siga respondiendo el precio viejo hasta que lo actualicen en el día, o que un pedido de turno medio complejo se pierda antes de llegar a recepción.",
+  "would_change_my_mind": "Que prueben primero el flujo completo conmigo en un entorno de prueba y me aseguren derivación inmediata a recepción con alerta si el bot duda o si necesito frenar un precio al instante.",
+  "price_too_cheap": 70000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

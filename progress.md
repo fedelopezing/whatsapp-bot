@@ -1,5 +1,25 @@
 # Historial de trabajo
 
+## 2026-12-01 · MKT-003 · Precios iniciales para clínicas
+
+- Se propuso cobrar el abono desde la activación y conservar el precio de alta de Gs 1.000.000 con Gs 500.000 iniciales y dos cuotas de Gs 250.000. Los abonos de prueba son Gs 250.000 y Gs 300.000. [Plan de precios](founder/pricing.md)
+- Se revisaron precios públicos, el cambio del BCP y las reglas de facturación del canal. Se ejecutó la función unitaria de `founder-cfo` con dos precios y dos estimaciones de OpenRouter. Se verificaron los calendarios, las rutas y el JSON. Los costos faltantes y la ausencia del panel quedaron registrados. [Supuestos](founder/numbers.json) · [Curva pendiente](founder/pricing-curve.md)
+- El fundador ajustó el alta a Gs 500.000 y mantuvo el abono en Gs 250.000. Se documentó la opción de Gs 200.000 al activar y dos cuotas de Gs 150.000. Google Calendar quedó como complemento futuro de Gs 50.000, limitado inicialmente a registrar turnos confirmados por recepción en un calendario. Se verificaron los cuatro calendarios de cobro y sus totales.
+
+## 2026-12-01 · MKT-002 · Prospectos y competencia para C2
+
+- Se priorizaron ocho prospectos odontológicos de Villa Elisa y Asunción con canales públicos. Se compararon ocho competidores y un sustituto manual. Se separaron referencias por moneda, alcance y costo de alta. [Mapa comercial](founder/competitors.md) · [Datos](founder/competitors.csv)
+- El fundador dio por terminada C1. Se registró una meta propuesta para C2 y quedaron pendientes la calificación de las cuentas, las cotizaciones y los pagos. La investigación no acredita demanda pagada.
+- Se verificaron estructura del CSV, correspondencia con la tabla, medianas, fuentes, estados del acta y formato mediante PowerShell y `git diff --check`.
+
+## 2026-12-01 · MKT-001 · Junta Founder
+
+- Se prepararon `founder/idea.md` y `founder/board/brief.md` a partir de `docs/product-marketing.md`. El fundador confirmó que el precio de implementación y la mensualidad están por definir.
+- Los evaluadores de Oferta, Monopolio y Producto votaron financiar con condiciones, con puntajes de 6, 5 y 6 sobre 10. El acta `founder/board.md` reúne ocho condiciones con evidencia esperada y conserva sus diferencias de criterio.
+- Se comprobaron en PowerShell los seis archivos, enlaces locales, votos, promedio de 5,67/10 y trazabilidad de las condiciones. `git diff --check` finalizó con código 0. El alcance fue documental.
+- Se actualizó `founder/idea.md` con la operación centralizada confirmada por el fundador, un piloto de texto en un comercio con catálogo como hipótesis y una fase futura de fotos con disponibilidad consultada en inventario. Se contrastó la promesa sobre el canal oficial con la política de WhatsApp Business.
+- El fundador eligió clínicas como primer segmento y mencionó spas como alternativa. Se ajustó `founder/idea.md` al alcance de recepción: precios fijos, horarios y solicitudes de turno con confirmación humana. La fase de fotos quedó como ampliación futura para comercios.
+
 ## 2026-11-30 · DEP-001 · Workflow de despliegue a Linode (GitHub Actions)
 
 - Se creó `.github/workflows/deploy.yml` replicando el flujo de `vyma_backend` (`push` a `main` y `workflow_dispatch`, compilación NestJS, empaquetado en `deploy/` y despliegue vía `easingthemes/ssh-deploy@v5.1.0` con `rsync`, `npm ci --omit=dev`, migraciones y `pm2 reload/start`), alineado a Node `22.15.1` como `code-quality.yml` y excluyendo `.wwebjs*` al no usar `whatsapp-web.js`.

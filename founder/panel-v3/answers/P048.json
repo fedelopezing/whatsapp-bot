@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El abono me parece razonable si de verdad recupera consultas de nuestras campañas fuera de horario, pero no apruebo nada sin comparar primero el costo total contra una agenda digital y un servicio gestionado.",
+  "objection": "Me cuesta creer que por Gs 150.000 todo incluido no haya sorpresas con la API de Meta para campañas, y tampoco sé si a mi recepción le va a servir cuando el paciente manda fotos, audios o pregunta tratamientos que no tienen precio fijo.",
+  "would_change_my_mind": "Que me pasen una comparativa real frente a una agenda digital y WhatsApp Business, y que mi recepción pueda probar el flujo primero con un número de prueba antes de tocar el WhatsApp principal de la clínica.",
+  "price_too_cheap": 70000,
+  "price_cheap": 150000,
+  "price_expensive": 300000,
+  "price_too_expensive": 500000
+}

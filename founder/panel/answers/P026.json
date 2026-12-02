@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Hoy me arreglo con WhatsApp Business gratis y prefiero pagar solo cuando se cierra una operación antes que sumar otro abono fijo. Además, no me cierra cómo pasa la conversación al asesor sin marear al cliente.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente termina recibiendo un mensaje de otro número distinto o tiene que repetir todo lo que ya dijo, y ahí perdés la venta.",
+  "would_change_my_mind": "Ver en vivo que el asesor pueda responder desde su celular usando el mismo número de la inmobiliaria y viendo el resumen, sin que el cliente tenga que repetir nada.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 200000,
+  "price_too_expensive": 350000
+}

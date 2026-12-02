@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Como agente independiente ya me arreglo con WhatsApp Business gratis y respuestas rápidas; sumar Gs. 150.000 fijos todos los meses por hasta 60.000 respuestas que jamás voy a usar me pesa más que responder yo mismo.",
+  "objection": "No quiero sumar otro abono mensual fijo cuando WhatsApp Business es gratis y la comisión recién la cobro si se cierra la operación; además, si el bot responde mal o frío, pierdo igual la plata que metí en Meta Ads.",
+  "would_change_my_mind": "Un plan chico para agente solo alrededor de Gs. 70.000 al mes (no necesito 60.000 mensajes ni derivar a otros asesores) o probarlo 14 días con mi pauta actual y ver que me agenda al menos dos visitas reales de madrugada.",
+  "price_too_cheap": 30000,
+  "price_cheap": 70000,
+  "price_expensive": 110000,
+  "price_too_expensive": 150000
+}

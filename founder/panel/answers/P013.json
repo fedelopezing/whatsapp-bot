@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Hoy ya nos arreglamos con WhatsApp Business gratis y nuestro CRM, y entre los asesores vamos respondiendo las consultas cuando se puede. Prefiero no sumar otro abono mensual fijo por algo que hoy resolvemos sin pagar extra.",
+  "objection": "Me cuesta justificar un gasto mensual fijo frente a WhatsApp Business que es gratis, y además temo que un bot conteste frío y termine espantando a los clientes antes de que hablen con un asesor.",
+  "would_change_my_mind": "Que me muestren con otro colega de Asunción que realmente agenda más visitas calificadas sin sonar robótico y sin complicar el WhatsApp que ya usan mis asesores.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 220000,
+  "price_too_expensive": 350000
+}

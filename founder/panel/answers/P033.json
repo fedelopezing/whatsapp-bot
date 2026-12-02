@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Me duele perder consultas de Meta Ads e InfoCasas a la noche o los domingos y el precio es re accesible, pero no me queda claro cómo se mantienen actualizados los precios, expensas y propiedades ya alquiladas. Con un equipo de asesores rotando stock todo el tiempo, no quiero sumar otra plataforma donde haya que cargar todo dos veces.",
+  "objection": "Que el bot termine pasando un precio viejo, expensas desactualizadas o una propiedad que ya se alquiló ayer a un lead pago de Meta Ads, o que mi equipo tenga que actualizar los datos en el CRM, en los portales y además en el bot.",
+  "would_change_my_mind": "Que me muestren cómo se sincroniza automáticamente con mi CRM, InfoCasas o una planilla única para que al marcar una propiedad como alquilada o ajustar un precio el bot se actualice solo sin doble carga.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 900000
+}

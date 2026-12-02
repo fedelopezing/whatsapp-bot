@@ -1,0 +1,13 @@
+{
+  "id": "P046",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Necesito ordenar los leads de Meta Ads que hoy se pierden entre los celulares de mis corredores, pero Gs. 150.000 al mes por API oficial e IA me hace desconfiar de que haya letra chica o cobros aparte de Meta. No voy a conectar el número donde entra nuestra pauta sin tener claro qué pasa con las tarifas de WhatsApp y cómo se controla la derivación al equipo.",
+  "objection": "Dice 'abono base de Gs. 150.000 todo incluido', pero no aclara si las conversaciones o plantillas de Meta se pagan aparte en dólares ni si ese precio cubre la derivación a mis 3 a 10 corredores.",
+  "would_change_my_mind": "Que me muestren por escrito y en una demo corta el costo real total sin sorpresas de Meta y cómo recibe cada corredor el lead en su celular dejando trazabilidad en la oficina.",
+  "price_too_cheap": 150000,
+  "price_cheap": 300000,
+  "price_expensive": 600000,
+  "price_too_expensive": 900000
+}

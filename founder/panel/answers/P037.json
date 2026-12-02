@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mi número de WhatsApp está impreso en todos mis carteles y portales, así que no me animo a conectarlo sin saber exactamente cómo funciona el respaldo de Meta y si el bot no va a inventar precios o expensas. Además, Gs. 150.000/mes por hasta 60.000 respuestas suena demasiado barato y me hace sospechar de costos ocultos.",
+  "objection": "Temo que haya cargos adicionales de Meta por mensaje que no me estén contando, perder o bloquear mi número principal de la inmobiliaria, o que la IA le pase mal el precio o las expensas a un cliente.",
+  "would_change_my_mind": "Que me expliquen por escrito cómo se facturan los costos de Meta sin letra chica, poder probar primero con un número secundario en los 14 días gratis y ver un candado claro para que el bot solo responda datos exactos de mi ficha.",
+  "price_too_cheap": 150000,
+  "price_cheap": 300000,
+  "price_expensive": 600000,
+  "price_too_expensive": 1000000
+}

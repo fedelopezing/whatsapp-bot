@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Por Gs. 150.000 el precio está muy accesible y me ayudaría muchísimo cuando estoy manejando o en visitas, pero ese número está impreso en todos mis carteles y portales. No lo voy a conectar a un bot sin tener certeza total de cómo evita inventar precios o expensas y cómo sigue la charla con mis asesores.",
+  "objection": "Me preocupa tocar mi WhatsApp principal y que la IA dé un dato errado de precio o expensas, o que al derivar al celular del asesor el cliente termine recibiendo mensajes de otro número distinto y desconfíe.",
+  "would_change_my_mind": "Probarlo primero con una propiedad real mía viendo que el bot se limita estrictamente a mi ficha sin improvisar, y que el asesor pueda tomar la conversación desde el mismo número de la inmobiliaria.",
+  "price_too_cheap": 50000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

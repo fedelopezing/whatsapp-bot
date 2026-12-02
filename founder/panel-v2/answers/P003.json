@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Aunque prometen que no hay doble carga, igual me hacen mantener una planilla compartida aparte cada vez que cambia un precio o se alquila una propiedad, y yo ya cargo todo en mi CRM. Como agente independiente que ya paga pauta en Meta, no voy a duplicar trabajo ni arriesgar mi WhatsApp Business sin una integración directa con mi sistema.",
+  "objection": "Dicen que es sin doble carga, pero si tengo que actualizar precios y disponibilidad en una planilla aparte de mi CRM es literalmente cargar todo dos veces, y además me sigue dando desconfianza tocar el WhatsApp Business que uso todos los días en mi celular.",
+  "would_change_my_mind": "Que se sincronice automáticamente con mi CRM (Tokko, Wasi, 2clics o KiteProp) sin usar planillas aparte, y ver funcionando en vivo Meta Coexistence en un celular real antes de conectar mi número.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 300000,
+  "price_too_expensive": 500000
+}

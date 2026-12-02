@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Si mi recepcionista igual tiene que agarrar el pedido y confirmar el turno en la agenda, no me queda claro cuánta carga real le saca en las horas pico. Para sumar otro gasto fijo todos los meses al cierre del mes, necesito ver un ahorro concreto de tiempo o más turnos cerrados, no solo pasar mensajes en limpio.",
+  "objection": "Me hace ruido que el sistema junte los datos pero recepción igual tenga que confirmar manualmente; siento que voy a pagar un abono mensual y mi gente va a seguir tapada revisando pedidos.",
+  "would_change_my_mind": "Que me muestren con un ejemplo real de otra clínica chica cuánto tiempo menos pasa recepción en el WhatsApp y que el reporte semanal pruebe turnos recuperados fuera de horario antes de cobrar el primer mes.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 220000,
+  "price_too_expensive": 350000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Dice que no hay doble carga, pero igual me pide mantener una planilla compartida aparte de mi CRM para actualizar precios y alquileres. Además, me sigue dando desconfianza meter un bot automático con clientes que buscan propiedades de ticket alto.",
+  "objection": "Por más que me carguen las primeras 30 propiedades, si después cada cambio de precio o unidad reservada en Tokko o Wasi lo tengo que volver a tocar en una planilla, nadie del equipo lo va a mantener al día y el bot va a pasar datos viejos o espantar clientes con respuestas robóticas.",
+  "would_change_my_mind": "Que se conecte directo con mi CRM actual (Tokko, Wasi, 2clics o KiteProp) para leer precios y disponibilidad sin tocar ninguna planilla, y ver en una prueba real que conversa natural sin parecer un robot.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 600000,
+  "price_too_expensive": 1200000
+}

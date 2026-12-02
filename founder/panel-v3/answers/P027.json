@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tenemos agenda digital y un proceso armado con recepción que hoy funciona, así que no voy a tocar el número principal de la clínica sin saber exactamente cómo queda operando. El precio no es el problema, pero necesito ver con mis propios ojos cómo toma el chat recepción y quién controla los cambios de precios.",
+  "objection": "No me queda claro qué pasa con el número que ya usa la clínica en el día a día, desde qué pantalla o teléfono entra recepción a cortar al bot cuando hace falta, ni cómo se controla quién actualiza los precios por WhatsApp.",
+  "would_change_my_mind": "Ver una demo o prueba previa en un número secundario donde mi recepcionista pruebe cómo tomar una conversación y confirmar que solo un responsable autorizado puede modificar precios.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

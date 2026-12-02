@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "El precio es muy accesible, pero ya uso CRM y la propuesta no deja claro cómo lee mis propiedades sin obligarme a cargarlas dos veces ni cómo toma la charla el asesor sin escribirle al cliente desde otro número.",
+  "objection": "Decir 'sin obligarte a cambiar tu CRM' no me garantiza integración real con Tokko, Wasi o 2clics, y si al derivar el lead el asesor igual termina escribiendo desde su celular personal, el cliente desconfía o vuelve a explicar lo mismo.",
+  "would_change_my_mind": "Que se sincronice automático con mi CRM actual para actualizar precios y disponibilidad sin doble carga, y que el asesor pueda responder desde el mismo número oficial de la inmobiliaria viendo el historial completo.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

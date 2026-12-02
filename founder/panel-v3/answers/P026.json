@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "En mi consultorio individual la recepción está holgada y con WhatsApp Business ya manejamos las consultas sin sumar otro abono mensual. Antes de pagar Gs 150.000 por mes, necesito comparar el costo total frente a una agenda digital o seguir como estamos.",
+  "objection": "Me preocupa que responda un precio viejo antes de que se actualice mi ficha vigente o que se pierda alguna solicitud de turno por el camino.",
+  "would_change_my_mind": "Que sincronice al instante con mi ficha de precios sin depender de avisos por WhatsApp y que reemplace también a la agenda digital dentro del mismo costo.",
+  "price_too_cheap": 30000,
+  "price_cheap": 70000,
+  "price_expensive": 130000,
+  "price_too_expensive": 180000
+}

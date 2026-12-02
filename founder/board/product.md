@@ -1,0 +1,36 @@
+# Lente de Producto (Product lens)
+Score: 7/10 | Vote: FUND IF
+
+## Lo que es fuerte
+- **Foco claro y disciplina para decir "no":** El producto evita la trampa de construir otro CRM inmobiliario completo o competir en publicación de portales contra herramientas ya adoptadas (`Tokko Broker`, `2clics`, `Wasi`, `KiteProp`). Se concentra en una sola cosa: atender al instante por WhatsApp, responder dudas concretas en español paraguayo, calificar y entregar el lead listo al asesor.
+- **Eliminación de un punto de falla catastrófico en el canal:** Operar sobre la API oficial de Meta elimina el riesgo de desconexiones y bloqueos definitivos asociados a bots por QR, un problema crítico cuando el número de WhatsApp está impreso en carteles, portales y anuncios de Meta Ads.
+- **Experiencia continua sin fricción de adopción:** Al no obligar a la inmobiliaria a migrar su inventario ni cambiar su CRM actual para empezar, reduce el esfuerzo inicial del cliente y ataca directo el momento donde hoy se pierden consultas (noches, fines de semana y picos de pauta).
+- **Base técnica holgada para la calidad conversacional:** Contar con un costo directo de IA de ~US$5/mes por tenant cubriendo hasta 60.000 respuestas/mes permite diseñar respuestas completas y naturales sin recortar turnos ni castigar al cliente por volumen de curiosos.
+
+## Qué lo mataría (los 3 riesgos principales, el más peligroso primero)
+1. **Costuras rotas en el traspaso (Bot → Asesor y Portales/CRM → Bot):** La experiencia se quiebra exactamente en los dos bordes del producto. Hacia adelante, si el bot califica al interesado pero la derivación obliga al asesor a escribir desde otro número (su celular personal) o a pedirle al comprador que repita sus datos, la experiencia se siente fragmentada y la inmobiliaria vuelve a perder trazabilidad. Hacia atrás, si el bot responde precios, expensas, disponibilidad o requisitos desactualizados porque no hay un mecanismo simple y confiable para mantener al día las fichas desde InfoCasas, Clasipar o el CRM del cliente, el bot pierde credibilidad al instante.
+2. **Fricción oculta en los primeros cinco minutos de onboarding (número existente y API oficial de Meta):** Migrar a la API oficial de Meta implica verificación comercial, configuración de WABA y decidir qué pasa con el número actual de la inmobiliaria (si ya usa WhatsApp Business App en un teléfono, migrarlo implica dejar de usar la app estándar en ese dispositivo, o bien usar un número nuevo distinto al de los carteles). Si el arranque no se siente simple y guiado, la promesa de implementación rápida se rompe antes de atender el primer lead.
+3. **Experiencia genérica o robótica que espanta al comprador:** En operaciones inmobiliarias (compra o alquiler), el usuario hace preguntas específicas (garantía, mascotas, cochera, financiación, expensas) y espera trato natural en español paraguayo. Si el bot interroga como un formulario rígido, inventa datos que no están en la ficha o no sabe escalar con elegancia cuando no tiene la respuesta, el lead abandona la conversación o llega frustrado al asesor.
+
+## Las preguntas que le haría al fundador
+- **¿Cuál es la única cosa que este producto debe hacer de forma impecable si hubiera que recortar todo lo demás?** Hoy se mencionan FAQ de propiedades, calificación y derivación: ¿el valor central es responder dudas exactas de cada propiedad o filtrar y agendar visitas?
+- **¿Cómo se ve exactamente la experiencia del comprador y del asesor en el segundo en que el bot deriva el lead?** ¿El asesor responde dentro de una bandeja compartida sobre el mismo número oficial, recibe un resumen con botón de WhatsApp hacia su celular personal, o cómo se evita que el comprador sienta un corte?
+- **¿Qué pasa en los primeros 5 minutos cuando una inmobiliaria quiere activar el bot con el número que ya tiene en sus carteles e InfoCasas?** ¿Cómo resuelven la convivencia o migración desde WhatsApp Business App sin paralizar su operación?
+- **¿Cómo se actualizan los precios, expensas, requisitos y propiedades reservadas/alquiladas sin que la inmobiliaria tenga que cargar todo dos veces?**
+- **Preguntas abiertas por falta de datos:**
+  - ¿Cuál es el precio mensual y eventual costo de implementación que el mercado de Gran Asunción está dispuesto a pagar? *(lo responde `/founder-pricing` y `/founder-consumer`)*.
+  - ¿Qué porcentaje de compradores reales tolera interactuar con el bot hasta completar la calificación sin pedir un humano antes, y qué tiempo máximo de respuesta esperan? *(lo responde `/founder-consumer`)*.
+  - ¿Cuál es el costo real por conversación de Meta, el costo en horas de soporte/onboarding por inmobiliaria y el margen neto resultante por tenant? *(lo responde `/founder-cfo`)*.
+
+## Si FUND IF: las condiciones (incluyendo condiciones del piloto ganador)
+El pivote merece avanzar **solo si** se resuelve la experiencia de punta a punta en las costuras (actualización de fichas, transición desde WhatsApp Business App y traspaso limpio al asesor) y se valida con un primer piloto en Gran Asunción que cumpla estas condiciones:
+
+1. **Alcance acotado y foco estricto ("decir no"):** El piloto debe correr con **1 inmobiliaria o desarrolladora activa** en Gran Asunción que ya genere consultas reales por Meta Ads (Click-to-WhatsApp), Instagram o portales (InfoCasas/Clasipar), usando únicamente el flujo central (respuesta 24/7 + calificación + derivación), sin construir módulos de CRM ni funciones a medida.
+2. **Onboarding sin fricción en el arranque:** Dejar el bot operativo con el catálogo activo del cliente y su canal de Meta configurado en un flujo asistido y reproducible, documentando el tiempo real de puesta en marcha y cualquier bloqueo con la verificación de Meta o el número existente.
+3. **Cero respuestas inventadas y datos actualizados:** Todo dato crítico (precio, expensas, cochera, mascotas, requisitos de garantía/ingresos) debe responderse estrictamente desde la fuente del cliente, con un protocolo claro de actualización y una salida limpia hacia el asesor cuando falte información.
+4. **Handoff sin costuras al asesor:** El asesor designado debe recibir el lead calificado con el resumen completo (zona, presupuesto, compra/alquiler, horario tentativo y propiedad de interés) de forma inmediata y sin obligar al interesado a repetir información.
+5. **Métricas observables de piloto ganador (al cierre de la ventana de prueba):**
+   - **Velocidad:** 100% de las consultas entrantes atendidas en segundos, especialmente fuera de horario laboral y fines de semana.
+   - **Tasa de calificación útil:** La mayoría de los leads reales que inician conversación completan los datos mínimos de calificación sin abandonar por fricción con el bot, y los asesores confirman que los leads derivados son accionables (no basura ni datos erróneos).
+   - **Adopción y retención del equipo:** Los corredores usan efectivamente los resúmenes derivados y el dueño/bróker confirma por escrito (o con compromiso de pago) que el sistema le ahorró tiempo y recuperó oportunidades que antes se perdían.
+   - **Estabilidad operativa:** Cero caídas del canal oficial de Meta y cero alucinaciones reportadas sobre precios o condiciones de las propiedades durante el piloto.

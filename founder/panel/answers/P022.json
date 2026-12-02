@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me cuesta confiar en dejarle a un bot los contactos por los que ya pago pauta en Meta Ads, porque en compra o alquiler la gente espera trato humano desde el primer mensaje. Además, siendo agente independiente prefiero seguir manejándome con WhatsApp Business gratis antes que sumar otro abono fijo mensual.",
+  "objection": "Un bot robótico va a espantar a mis clientes que buscan comprar o alquilar, y si contesta mal un dato de la propiedad pierdo una comisión grande.",
+  "would_change_my_mind": "Ver primero una demo real con conversaciones reales de inmobiliaria en español paraguayo donde compruebe que responde natural y no espanta a la gente, con un plan más chico para agente independiente.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 150000,
+  "price_too_expensive": 250000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio de Gs. 150.000 me cierra bien si recupero consultas de mi pauta en Meta Ads, pero hoy me manejo con WhatsApp Business y no me animo a conectar mi número principal de los carteles y portales sin estar segura de que no se bloquee ni invente datos.",
+  "objection": "Mi número está impreso en todos mis carteles y portales: me da miedo perder el control de mi WhatsApp de siempre o que la IA tire mal un precio o el monto de las expensas y me haga quedar mal con un cliente.",
+  "would_change_my_mind": "Poder probar los 14 días con un número de prueba o ver cómo garantizan que el bot solo responde con mi planilla exacta sin inventar precios ni afectar mi WhatsApp Business en el celular.",
+  "price_too_cheap": 50000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

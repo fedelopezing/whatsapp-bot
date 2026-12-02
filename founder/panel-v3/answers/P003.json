@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya tenemos agenda digital y un flujo armado que funciona bien, y mi recepcionista contesta el WhatsApp sin problema y le sobra tiempo. Sumar una herramienta más, aunque sea barata, es meter ruido en algo que hoy no nos está fallando.",
+  "objection": "No veo la necesidad de pagar por algo que mi recepcionista ya resuelve bien usando WhatsApp Business y nuestra agenda actual, ni quiero hacerle perder tiempo probando un flujo nuevo al pedo.",
+  "would_change_my_mind": "Si creciera la demanda de turnos a la noche o fines de semana al punto de que recepción no dé abasto y pueda comprobar en los 14 días que me recupera pacientes reales sin tocar mi agenda.",
+  "price_too_cheap": 40000,
+  "price_cheap": 90000,
+  "price_expensive": 180000,
+  "price_too_expensive": 280000
+}

@@ -1,0 +1,69 @@
+{
+  "business": "Puntocode WhatsApp AI Bot Engine (Vertical Inmobiliaria Gran Asunción)",
+  "target": "Dueños de inmobiliarias chicas/medianas, brokers con 3 a 10 asesores y agentes inmobiliarios independientes en Gran Asunción que captan consultas por WhatsApp desde Meta Ads, Instagram o portales (InfoCasas, Clasipar).",
+  "where": "Gran Asunción, Paraguay (Asunción, Villa Elisa, Luque, San Lorenzo, Lambaré, Fernando de la Mora, Mariano Roque Alonso)",
+  "age": [25, 58],
+  "segments": [
+    {
+      "name": "Dueño de inmobiliaria chica/mediana",
+      "share": 0.40,
+      "income": [36000, 96000]
+    },
+    {
+      "name": "Broker con 3-10 asesores",
+      "share": 0.30,
+      "income": [60000, 180000]
+    },
+    {
+      "name": "Agente independiente con pauta en Meta Ads",
+      "share": 0.30,
+      "income": [18000, 48000]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Urgido por leads perdidos",
+      "share": 0.22,
+      "how": "Invierte en Meta Ads e InfoCasas pero pierde consultas de noche y fines de semana por demora en responder."
+    },
+    {
+      "name": "Cauteloso con su número",
+      "share": 0.18,
+      "how": "Tiene su número impreso en carteles y portales; teme bloqueos de Meta o que el bot invente precios o expensas."
+    },
+    {
+      "name": "Ya usa CRM inmobiliario",
+      "share": 0.18,
+      "how": "Usa Tokko, 2clics, Wasi o KiteProp y rechaza cualquier herramienta que lo obligue a cargar propiedades dos veces."
+    },
+    {
+      "name": "Sensible al precio",
+      "share": 0.16,
+      "how": "Compara cada abono mensual contra usar WhatsApp Business gratis o pagar comisiones solo cuando se cierra."
+    },
+    {
+      "name": "Escéptico de la IA",
+      "share": 0.14,
+      "how": "Cree que los bots suenan robóticos, no entienden español paraguayo (voseo) y espantan a compradores."
+    },
+    {
+      "name": "Líder de equipo disperso",
+      "share": 0.12,
+      "how": "Maneja 3 a 10 corredores que atienden desde sus celulares personales y pierde trazabilidad de los leads."
+    }
+  ],
+  "objections": [
+    "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular?",
+    "¿Cómo se actualizan los precios, expensas o propiedades ya alquiladas sin cargar todo dos veces?",
+    "Gs. 150.000/mes suena muy barato, ¿hay costos ocultos por mensajes de Meta?",
+    "Un bot robótico va a espantar a mis clientes que buscan comprar o alquilar.",
+    "Ya usamos WhatsApp Business gratis o nuestro CRM actual y nos arreglamos.",
+    "Si el bot deriva al celular del asesor, el cliente tiene que repetir todo o recibe mensaje de otro número."
+  ],
+  "habits": [
+    "recibís consultas de Meta Ads e InfoCasas a las 22:00 o los domingos mientras estás con tu familia",
+    "tus propiedades tienen precios en dólares o guaraníes, expensas, requisitos de garantía, mascotas y cochera",
+    "cuando estás en una visita o manejando por Asunción no podés contestar el WhatsApp al instante",
+    "cada cliente perdido en Meta Ads es plata de pauta tirada a la basura"
+  ]
+}

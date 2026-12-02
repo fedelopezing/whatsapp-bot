@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Mi número está en todos mis carteles y portales y tengo entre 3 y 10 asesores trabajando encima; no lo voy a conectar a un bot sin saber cómo se actualizan precios, expensas y propiedades alquiladas sin cargar todo dos veces. Además, si la IA llega a inventar un monto o una condición de alquiler, el problema legal y con el propietario me lo como yo.",
+  "objection": "No explica cómo se sincroniza el inventario real para evitar cargar propiedades dos veces ni qué garantías hay de que no invente precios o afecte la operatoria de mi número principal.",
+  "would_change_my_mind": "Que me muestren en vivo cómo toma precios, expensas y disponibilidad directo desde mi planilla o CRM actual sin doble carga, y probarlo primero en un número secundario antes de tocar el número de mis carteles.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 600000,
+  "price_too_expensive": 1000000
+}

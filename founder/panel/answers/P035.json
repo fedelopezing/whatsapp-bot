@@ -1,0 +1,13 @@
+{
+  "id": "P035",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Ya tengo todo mi catálogo cargado en mi CRM y no voy a perder tiempo cargando propiedades dos veces; decir 'sin cambiar tu CRM' no me asegura que se sincronice solo. Además, me da desconfianza conectar el número principal de la inmobiliaria a la API de Meta sin saber qué pasa con mi teléfono.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular? Tampoco me queda claro de dónde saca precios, expensas o requisitos si no se conecta directo a mi CRM.",
+  "would_change_my_mind": "Que se sincronice automáticamente con mi CRM actual (Tokko, Wasi, 2clics o KiteProp) sin cargar propiedades dos veces y sin perder el WhatsApp Business en el celular.",
+  "price_too_cheap": 80000,
+  "price_cheap": 180000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

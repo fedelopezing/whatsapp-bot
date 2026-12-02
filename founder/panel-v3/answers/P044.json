@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "En mi consultorio la recepción está holgada y hoy atiende bien, así que no quiero meter un asistente automático sin ver primero cómo mi recepcionista toma el control de un chat. Además, que los precios se actualicen en el día por WhatsApp me hace temer que en ese interín le responda un monto viejo a un paciente.",
+  "objection": "No veo claro quién actualiza la lista de precios ni en qué momento exacto impacta, ni cómo mi recepción retoma la conversación sin que se pierda una solicitud de turno.",
+  "would_change_my_mind": "Que podamos probar el flujo en un número de prueba con mi recepcionista antes de conectar el del consultorio, viendo cómo ella toma cualquier chat al instante y cómo editamos precios nosotros mismos en el momento.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 180000,
+  "price_too_expensive": 250000
+}

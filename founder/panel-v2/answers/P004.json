@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Aunque el precio está bien y me serviría cuando estoy en visitas o manejando por Asunción, sigo desconfiando de que un bot de IA suene natural y no espante a clientes de InfoCasas o Meta Ads. Tampoco me termina de convencer conectar el número principal de mi inmobiliaria sin comprobar primero cómo maneja consultas reales.",
+  "objection": "Que el bot suene robótico, se trabe con modismos paraguayos, audios o preguntas fuera de la planilla, y termine quemando un lead caliente de compra o alquiler, sumado al miedo de tener líos o costos raros en Meta Business.",
+  "would_change_my_mind": "Probarlo en vivo con mis propias propiedades frente a consultas desordenadas o audios y ver que responde como un asesor real, más la referencia de otro corredor de Gran Asunción que ya lo use sin problemas en su WhatsApp.",
+  "price_too_cheap": 150000,
+  "price_cheap": 250000,
+  "price_expensive": 500000,
+  "price_too_expensive": 800000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio es muy accesible para una inmobiliaria, pero manejo un equipo disperso de hasta 10 corredores que trabajan desde sus celulares personales y no me cierra cómo todos retomarían el chat desde el mismo número sin pisarse ni perder la trazabilidad. Además, el plan topea en 5 asesores y no explica cómo asigna y controla qué corredor atendió cada consulta.",
+  "objection": "Si el bot deriva el resumen al celular del asesor y este le escribe desde su línea personal, el cliente recibe mensajes de otro número y tiene que repetir todo; y si todos comparten el mismo WhatsApp Business, pierdo el control de quién tomó el lead y qué seguimiento le dio.",
+  "would_change_my_mind": "Que me muestren en vivo cómo se asigna cada lead a un asesor puntual (con opción para más de 5 corredores) para que continúe la charla desde el mismo número de la inmobiliaria con el historial completo y un registro claro para mí de quién respondió cada consulta.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 650000,
+  "price_too_expensive": 1200000
+}

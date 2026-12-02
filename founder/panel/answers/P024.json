@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio de Gs. 150.000 es muy bajo y la prueba gratis tienta, pero la propuesta no aclara cómo atiende mi equipo de corredores después de la derivación. Si al conectar la API oficial mis 3 a 10 asesores siguen escribiendo desde sus celulares personales, el cliente recibe mensaje de otro número y yo sigo perdiendo la trazabilidad de la venta.",
+  "objection": "Si el bot deriva al celular del asesor, el cliente igual termina recibiendo un mensaje desde un número desconocido o repitiendo datos, y no veo si incluye una bandeja compartida para que todos respondan desde el número de la inmobiliaria.",
+  "would_change_my_mind": "Que me aseguren que mis asesores pueden tomar el chat y responder desde una bandeja compartida usando el mismo número oficial de la inmobiliaria, con historial visible de precios en USD o guaraníes y sin perder el control de cada lead.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 900000
+}

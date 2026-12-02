@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Estoy perdiendo consultas de Meta Ads e InfoCasas de noche y los fines de semana, y cada lead que se enfría es plata de pauta tirada a la basura. Con alta a Gs. 0, 14 días gratis y sin cambiar mi CRM, lo pruebo ya mismo y por Gs. 150.000 al mes se paga solo con no perder un interesado.",
+  "objection": "Gs. 150.000/mes suena muy barato y el texto dice 'abono base', así que mi mayor duda es si después hay costos ocultos por mensajes de la API de Meta o si el bot responde mal y me quema leads por los que ya pagué pauta.",
+  "would_change_my_mind": "Que en la prueba vea que Meta me cobra cargos aparte que no me avisaron o que el bot suene robótico y dé datos equivocados de las propiedades.",
+  "price_too_cheap": 120000,
+  "price_cheap": 200000,
+  "price_expensive": 500000,
+  "price_too_expensive": 850000
+}

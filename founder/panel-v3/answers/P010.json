@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Hoy mi recepción está holgada y atiende bien los mensajes, así que no le veo sentido a sumar un gasto fijo mensual de Gs 150.000 ni a meter una herramienta que le agregue pasos al equipo.",
+  "objection": "Aunque aclare que no hay API keys ni cobros aparte, antes de tocar nada tengo que consultar con recepción, y si el bot igual les pasa pedidos para confirmar temo que les sume trabajo en vez de ahorrarles tiempo.",
+  "would_change_my_mind": "Que la demanda nos desborde fuera de horario y mi recepcionista me diga que sola ya no da abasto y que el bot realmente le saca carga sin complicarle la agenda.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 150000,
+  "price_too_expensive": 220000
+}

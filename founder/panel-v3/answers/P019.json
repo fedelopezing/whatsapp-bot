@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Aunque en horas pico la recepción se nos satura, no me animo a tocar el número que la clínica usa hace años sin saber cómo queda el WhatsApp en el celular del consultorio. Tampoco quiero sumar otro gasto fijo al cierre del mes si después terminamos haciendo doble trabajo.",
+  "objection": "Dice que no pierdo el manejo de mi número, pero no me queda claro si al pasar a la API de Meta la recepcionista sigue viendo y respondiendo desde el teléfono como siempre o si se complica volver atrás si no funciona.",
+  "would_change_my_mind": "Ver funcionando en una clínica parecida cómo queda el mismo número en el celular de recepción sin perder historial ni contactos, y comprobar en la prueba que realmente baja los mensajes repetidos.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 180000,
+  "price_too_expensive": 280000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Estoy quemando plata en Meta Ads e InfoCasas cada vez que entra una consulta un sábado a la noche y nadie responde hasta el lunes. Por Gs. 250.000 al mes, pudiendo probarlo primero con mis propios avisos y sin perder el WhatsApp del celular, me cierra para tapar esa fuga.",
+  "objection": "Me sigue preocupando que por más voseo que tenga, un cliente que busca comprar o alquilar note que habla con un bot robótico y se enfríe, y también quiero ver cómo se maneja si somos más de 5 asesores.",
+  "would_change_my_mind": "Si al probarlo con mis avisos antes de conectar el número veo que responde duro, tipo robot, o se confunde al derivar entre los asesores, no lo conecto ni loco.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 600000,
+  "price_too_expensive": 1000000
+}

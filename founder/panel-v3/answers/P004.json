@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Como soy consultorio individual y mi recepción está holgada, hoy no tenemos un problema grande de mensajes sin responder que justifique sumar otro abono mensual fijo de Gs 150.000.",
+  "objection": "Me preocupa que en algún ajuste de aranceles el bot termine pasando un precio viejo o que se pierda una solicitud en el medio, y encima pagar todos los meses por algo que no me asegure turnos nuevos reales.",
+  "would_change_my_mind": "Que en la prueba de 14 días vea turnos concretos recuperados fuera de horario que cubran de sobra el abono, con un control simple para validar que los precios respondidos coinciden con mi ficha vigente.",
+  "price_too_cheap": 40000,
+  "price_cheap": 80000,
+  "price_expensive": 150000,
+  "price_too_expensive": 220000
+}

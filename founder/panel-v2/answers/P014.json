@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio es accesible para mi inmobiliaria, pero me da desconfianza poner un bot automático frente a clientes que buscan comprar o alquilar y que terminen espantados por respuestas frías o robóticas. Además, mis corredores hoy atienden desde sus celulares personales y no me cierra cómo ordenar esa derivación sin generar fricción en el equipo.",
+  "objection": "Que el bot responda de forma mecánica, no entienda matices de una negociación inmobiliaria y espante al interesado antes de que lo agarre un asesor, sumado a la duda de cómo funciona con corredores que usan sus teléfonos personales.",
+  "would_change_my_mind": "Probar una charla real con casos difíciles de alquiler y compra en español paraguayo donde no parezca un robot, y ver cómo le llega el lead resumido y ordenado a cada corredor sin cambiar su celular.",
+  "price_too_cheap": 100000,
+  "price_cheap": 200000,
+  "price_expensive": 500000,
+  "price_too_expensive": 900000
+}

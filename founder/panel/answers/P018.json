@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio es accesible y de verdad pierdo consultas de Meta Ads e InfoCasas a la noche, pero no me animo a conectar mi WhatsApp y arriesgar clientes que me cuesta plata conseguir sin ver antes cómo responde.",
+  "objection": "Un bot robótico o que conteste fuera de lugar va a espantar a la gente que quiere comprar o alquilar, y además me da desconfianza pasar mi número de trabajo a una API sin saber si después pierdo el control de mis chats.",
+  "would_change_my_mind": "Probar primero una conversación de muestra real con una propiedad mía para comprobar que suena natural y poder activarlo solo a la noche o los fines de semana.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

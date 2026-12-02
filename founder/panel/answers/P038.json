@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me urge dejar de perder consultas nocturnas y de fin de semana que pagamos con Meta Ads e InfoCasas, pero Gs. 150.000/mes todo incluido suena demasiado barato para usar la API oficial de Meta con un equipo de asesores. Sin claridad sobre qué pasa con la facturación de Meta y cómo maneja precios en dólares/guaraníes o derivación equitativa entre mis corredores, prefiero no arriesgar la atención de mis leads.",
+  "objection": "Gs. 150.000/mes con hasta 60.000 respuestas suena irreal frente a lo que cobra Meta por conversaciones; sospecho que hay costos ocultos de Meta API aparte o que la IA va a responder mal sobre expensas, garantías y mascotas.",
+  "would_change_my_mind": "Que aclaren por escrito si los mensajes de Meta API se facturan aparte en mi Business Manager y ver una prueba en vivo derivando un lead real a uno de mis asesores según zona y presupuesto.",
+  "price_too_cheap": 150000,
+  "price_cheap": 350000,
+  "price_expensive": 850000,
+  "price_too_expensive": 1500000
+}

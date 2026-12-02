@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me urge dejar de perder leads de Meta Ads e InfoCasas de noche o en fin de semana, pero no conectaría mi número principal a la API oficial de Meta sin saber si voy a perder mi WhatsApp Business del celular.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo mi WhatsApp Business del celular cuando estoy manejando o en visitas? La propuesta no aclara cómo sigo operando desde el teléfono con mis asesores, y a Gs. 150.000/mes con hasta 60.000 respuestas me genera desconfianza dejarle ahí leads pagos.",
+  "would_change_my_mind": "Que aclaren explícitamente que no pierdo mi WhatsApp Business en el celular (o cómo funciona la derivación sin cortar mi operación actual) y ver una prueba real de cómo califica y responde sin errores sobre precios o expensas.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 650000,
+  "price_too_expensive": 1400000
+}

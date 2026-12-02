@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Mi recepción hoy está holgada y responde bien en el día, así que no veo suficientes turnos perdidos como para sumar otra herramienta. Tampoco me queda claro cómo el reporte semanal mide qué consultas retomó recepción y cuántas terminaron en turno real.",
+  "objection": "Tener que estar pendiente de que los precios del bot coincidan siempre con mi ficha vigente sin tener trazabilidad real de qué pasó con cada consulta después de pasarla a recepción.",
+  "would_change_my_mind": "Que el reporte semanal permita ver consulta por consulta qué retomó recepción y si terminó en turno confirmado o perdido, para justificar el primer pago.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 200000,
+  "price_too_expensive": 350000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El abono es accesible, pero hoy no me animo a poner un bot en nuestro WhatsApp por miedo a que suene robótico y espante a clientes que buscan comprar o alquilar. Además, dicen que no hace falta cambiar el CRM, pero no aclaran si sincroniza solo o si igual hay que cargar las propiedades dos veces.",
+  "objection": "Me pesa mucho el riesgo de que un bot frío o impreciso me queme los leads que pagamos en Meta Ads e InfoCasas, sumado a tener que mantener fichas de propiedades fuera de mi CRM actual.",
+  "would_change_my_mind": "Probar una conversación real en WhatsApp donde responda natural como un asesor paraguayo y confirmar que lee el inventario directo de mi CRM sin doble carga.",
+  "price_too_cheap": 50000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

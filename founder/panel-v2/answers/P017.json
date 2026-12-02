@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "convenience",
+  "reason": "Aunque prometen evitar la doble carga, el sistema depende de editar una planilla compartida aparte de nuestro CRM actual, y con varios asesores eso implica mantener la información dos veces. Hoy ya nos arreglamos con nuestro CRM y WhatsApp Business sin sumar otra planilla que administrar.",
+  "objection": "Si el bot responde desde una planilla y no se sincroniza directo con Tokko, Wasi, 2clics o KiteProp, apenas cambie un precio o se alquile una propiedad en el CRM y alguien se olvide de actualizar la planilla, vamos a quedar mal con los leads de Meta Ads e InfoCasas.",
+  "would_change_my_mind": "Que se conecte de forma nativa o por feed automático a nuestro CRM (Tokko, 2clics, Wasi o KiteProp) sin tener que tocar ni actualizar ninguna planilla paralela, y que contemple equipos de hasta 10 asesores.",
+  "price_too_cheap": 100000,
+  "price_cheap": 250000,
+  "price_expensive": 500000,
+  "price_too_expensive": 850000
+}

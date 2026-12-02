@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Cada consulta de Meta Ads que pierdo de noche o el fin de semana es plata de pauta que tiro, y Gs. 250.000 al mes se paga solo si rescato aunque sea un cliente. Lo que me convence de probar es que puedo testearlo en vivo con mis propios avisos antes de conectar mi número oficial y con API de Meta Coexistence.",
+  "objection": "Aunque prometa español paraguayo y leer solo la planilla, me da desconfianza que en la práctica suene robótico cuando un cliente pregunta algo rebuscado, o que conectar mi número de los carteles y portales a otro sistema me traiga algún problema técnico.",
+  "would_change_my_mind": "Si en la prueba previa con mis avisos el bot suena frío o robótico, o si al momento del alta veo cualquier riesgo para mi número actual.",
+  "price_too_cheap": 80000,
+  "price_cheap": 180000,
+  "price_expensive": 350000,
+  "price_too_expensive": 500000
+}

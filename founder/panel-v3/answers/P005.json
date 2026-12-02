@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No me cierra cómo el reporte semanal va a medir qué consultas retomó recepción y si terminaron en turno real si no se conecta con nuestra agenda. Como tenemos campañas pagas, no quiero sumar un abono más ni arriesgar leads sin poder auditar qué pasó con cada paciente.",
+  "objection": "Prometen reporte de turnos recuperados sin cambiar de sistema, pero no explican cómo verifican si recepción confirmó la cita o la dejó pasar.",
+  "would_change_my_mind": "Que me muestren en la prueba un seguimiento claro consulta por consulta donde se vea qué derivó el bot, qué retomó recepción y qué se confirmó en agenda.",
+  "price_too_cheap": 80000,
+  "price_cheap": 150000,
+  "price_expensive": 350000,
+  "price_too_expensive": 600000
+}

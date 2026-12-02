@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Me duele perder consultas de Meta Ads porque es plata mía tirada, y el precio de Gs. 150.000 es accesible, pero no conectaría mi número principal —el que ya tengo en carteles y portales— sin saber exactamente cómo actualiza precios y expensas ni cómo evita inventar datos.",
+  "objection": "No explica cómo se sincronizan precios, expensas o propiedades ya alquiladas sin que tenga que cargar todo dos veces, ni qué pasa con mi número impreso si algo falla con la API de Meta o si el bot pasa un monto equivocado a un cliente.",
+  "would_change_my_mind": "Que me muestren en una demo real cómo toma precios, expensas y disponibilidad automáticamente desde mis portales o planilla sin doble carga, con control estricto para no inventar cifras y sin perder el uso normal de mi número en el celular.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 280000,
+  "price_too_expensive": 450000
+}

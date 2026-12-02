@@ -1,0 +1,13 @@
+{
+  "id": "P041",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Para el tamaño de mi consultorio, mi recepcionista se encarga del WhatsApp y lo que queda colgado en hora pico lo revisamos al cierre. El precio no es caro, pero no siento que necesitemos meter un bot ahora mismo.",
+  "objection": "Por más que digan llave en mano, me genera duda conectar el número del consultorio a la API de Meta y que al final le termine dando más trabajo a mi recepcionista revisando lo que respondió el asistente.",
+  "would_change_my_mind": "Comprobar en una semana real cuántos turnos estamos perdiendo fuera de horario sin que mi equipo tenga que hacer prácticamente nada para arrancar.",
+  "price_too_cheap": 50000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

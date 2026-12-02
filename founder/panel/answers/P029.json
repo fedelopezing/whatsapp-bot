@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Ya manejamos todo con nuestro CRM inmobiliario y WhatsApp Business, y aunque molesten las consultas a las diez de la noche o los domingos, nos arreglamos así. Que diga 'sin cambiar tu CRM' no me asegura que no tenga que cargar dos veces las propiedades y precios en otro sistema.",
+  "objection": "El riesgo de terminar manteniendo propiedades, precios y estados en dos plataformas distintas por falta de conexión automática con mi CRM actual, además de complicar el WhatsApp que ya usan mis asesores.",
+  "would_change_my_mind": "Que se conecte automático a mi CRM actual (Tokko, Wasi, 2clics o KiteProp) para leer propiedades sin cargar nada dos veces y registre ahí mismo al lead calificado.",
+  "price_too_cheap": 80000,
+  "price_cheap": 180000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

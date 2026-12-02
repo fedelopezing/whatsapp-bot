@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Por más que digan que usan la API oficial, ese número está en todos mis carteles y portales y no me arriesgo a conectarlo de entrada a un bot nuevo que pueda inventar un precio o una expensa. Hoy con WhatsApp Business gratis y nuestro CRM nos arreglamos bastante bien.",
+  "objection": "Me da mucha desconfianza conectar el número principal de la inmobiliaria a una herramienta que recién conozco, tanto por algún problema con Meta como por si la IA responde mal sobre precios o requisitos.",
+  "would_change_my_mind": "Poder probarlo primero con un número secundario solo para campañas de pauta, con garantía de que nunca inventa datos fuera de mi ficha y viendo otra inmobiliaria de Asunción que ya lo use sin problemas.",
+  "price_too_cheap": 80000,
+  "price_cheap": 180000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

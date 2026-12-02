@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "No me cierra que por Gs. 150.000 al mes te cubra todo incluyendo la API de Meta, y menos todavía confiarle mis clientes de propiedades a un bot que probablemente responda como robot y me espante consultas buenas.",
+  "objection": "Gs. 150.000/mes suena demasiado barato como para ser real: seguro hay costos ocultos de Meta por conversación y, si el bot no maneja bien el voseo paraguayo o se traba con precios en dólares, expensas y garantías, mis asesores van a perder ventas.",
+  "would_change_my_mind": "Probarlo en vivo hablando con un número de demo que responda con voseo natural sobre propiedades reales en dólares y guaraníes, y ver por escrito un desglose claro de que los mensajes de Meta no generan cobros sorpresa.",
+  "price_too_cheap": 200000,
+  "price_cheap": 350000,
+  "price_expensive": 700000,
+  "price_too_expensive": 1200000
+}

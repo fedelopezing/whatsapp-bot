@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tenemos agenda digital y un proceso ordenado en la clínica, y un reporte semanal general no me alcanza para aprobar un piloto: necesito medir qué consultas retomó recepción y qué pasó con cada una. Además, esperar a que actualicen precios en el día por WhatsApp me deja expuesta a que salga una tarifa vieja.",
+  "objection": "Me preocupa que responda un precio viejo si cambia un arancel o que se pierda una solicitud sin poder rastrear al cierre del día si recepción la cerró o quedó colgada.",
+  "would_change_my_mind": "Un registro diario por solicitud que muestre qué consultas tomó recepción y si terminaron en turno confirmado, más poder actualizar precios al instante sin esperar a soporte.",
+  "price_too_cheap": 60000,
+  "price_cheap": 120000,
+  "price_expensive": 280000,
+  "price_too_expensive": 450000
+}

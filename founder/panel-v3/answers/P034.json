@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tenemos una agenda digital y un proceso consolidado con todo el equipo, así que no me cierra sumar un filtro aparte que no se integra directo al sistema y depende de actualizar precios por WhatsApp.",
+  "objection": "Me preocupa que en un cambio de arancel responda con un precio viejo antes de que lo actualicen en el día, o que entre el traspaso del bot a recepción se pierda alguna solicitud de turno.",
+  "would_change_my_mind": "Que se integre en tiempo real con nuestra agenda digital para reflejar precios y disponibilidad al instante, y ver una comparativa clara de costo total frente a WhatsApp Business.",
+  "price_too_cheap": 60000,
+  "price_cheap": 120000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

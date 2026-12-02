@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "En mi consultorio trabajamos con una sola silla y mi recepcionista maneja tranquila el WhatsApp, así que no siento que estemos perdiendo turnos como para sumar otro gasto fijo todos los meses.",
+  "objection": "Antes de tocar el número del consultorio tengo que hablar con recepción, porque si el bot igual le deja pedidos para revisar y cargar en la agenda, capaz le suma pasos al pedo y no recupera suficientes turnos reales.",
+  "would_change_my_mind": "Que mi recepcionista me diga que de verdad se nos escapan pacientes a la siesta o los fines de semana y que en la prueba gratis veamos turnos concretos recuperados que paguen de sobra esos Gs 150.000.",
+  "price_too_cheap": 50000,
+  "price_cheap": 90000,
+  "price_expensive": 150000,
+  "price_too_expensive": 220000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Como hacemos campañas y entran consultas fuera de horario, la propuesta me llama la atención, pero no voy a activar nada sin saber primero qué pasa en la práctica con el número que ya usa la clínica. Antes de sumar otro gasto fijo mensual, necesito comparar bien si conviene frente a una agenda digital o exprimir mejor WhatsApp Business.",
+  "objection": "Quiero saber qué pasa con el número que ya usa la clínica: si conectamos la API oficial, si recepción puede seguir respondiendo normal desde el celular y si después de los 14 días podemos volver atrás sin trabas.",
+  "would_change_my_mind": "Que me muestren paso a paso cómo sigue operando recepción con nuestro número actual sin perder mensajes ni el manejo del WhatsApp, junto con una comparativa clara de costo-beneficio frente a WhatsApp Business y una agenda digital.",
+  "price_too_cheap": 60000,
+  "price_cheap": 120000,
+  "price_expensive": 280000,
+  "price_too_expensive": 450000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio de Gs 150.000 no es descabellado, pero si mi recepción igual tiene que entrar a confirmar cada turno en la agenda, no me queda claro cuánto trabajo real le saca en las horas pico. Antes de sumar un gasto fijo y pedirle a mi gente que pruebe un flujo nuevo, necesito estar segura de que no va a ser doble control.",
+  "objection": "Si el asistente solo junta datos y recepción igual tiene que revisar el WhatsApp y confirmar en la agenda, capaz terminamos haciendo doble trabajo en vez de descomprimir el mostrador.",
+  "would_change_my_mind": "Ver un ejemplo concreto de cómo le llega el resumen a recepción y comprobar con mi recepcionista en los 14 días que de verdad le ahorra tiempo en hora pico.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 220000,
+  "price_too_expensive": 350000
+}

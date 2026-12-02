@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "El precio es re accesible y odio perder consultas de Meta Ads o InfoCasas a las 22:00 o los domingos, pero la propuesta no aclara si pierdo mi WhatsApp Business del celular al pasar a la API oficial. Tampoco dice si se sincroniza solo con mi CRM actual o si me va a obligar a cargar todas las propiedades dos veces.",
+  "objection": "Si conecto mi número a la API oficial de Meta, ¿pierdo el WhatsApp Business del celular? Además, ya tengo mi cartera en el CRM y no pienso perder tiempo cargando propiedades en otra plataforma.",
+  "would_change_my_mind": "Que me confirmen que mantengo mi WhatsApp Business funcionando en el celular y que se conecta directo con mi CRM (Tokko, Wasi, 2clics o KiteProp) sin doble carga.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

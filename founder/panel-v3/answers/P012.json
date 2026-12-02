@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Ya tenemos agenda digital y un proceso que funciona bien en recepción, así que no voy a probar algo nuevo si no veo cómo miden qué consultas retomó recepción y si terminaron en turno real. Con un reporte general no me alcanza para justificar después el gasto fijo al cierre de mes.",
+  "objection": "Si no se conecta con nuestra agenda actual, no entiendo cómo el reporte semanal puede comprobar qué pasó después de que el bot le pasa el pedido a recepción ni cuántos turnos se recuperaron de verdad.",
+  "would_change_my_mind": "Que me muestren antes cómo queda el tablero o reporte de seguimiento con el estado de cada consulta derivada (si recepción la cerró, quedó pendiente o se perdió).",
+  "price_too_cheap": 70000,
+  "price_cheap": 150000,
+  "price_expensive": 300000,
+  "price_too_expensive": 500000
+}

@@ -1,6 +1,75 @@
 {
   "features": [
     {
+      "id": "MKT-004",
+      "name": "Panel simulado de compradores para el piloto dental",
+      "description": "Evaluar la propuesta vigente con 100 compradores simulados antes de probar el canal de captación.",
+      "dependencies": ["MKT-002", "MKT-003"],
+      "owner": "coordinador",
+      "status": "in_progress",
+      "acceptance": [
+        "Se reparten 100 tarjetas reproducibles con ingresos, hábitos y objeciones, y los compradores reciben la misma oferta.",
+        "Cada respuesta válida proviene de un subagente que evalúa una tarjeta y queda guardada con su identificador.",
+        "El informe registra compras y rechazos, motivos textuales simulados y condiciones de cambio sin tratarlos como demanda real."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "MKT-003",
+      "name": "Precio y financiación del piloto dental",
+      "description": "Comparar el precio del alta y el abono con los competidores y preparar una prueba de cobro para clínicas odontológicas.",
+      "dependencies": ["MKT-002"],
+      "owner": "coordinador",
+      "status": "done",
+      "acceptance": [
+        "La propuesta distingue alta, abono, cuota inicial, calendario e importe anual.",
+        "El análisis compara ofertas públicas y evalúa dos abonos con el costo estimado de OpenRouter.",
+        "Se documentan las cifras pendientes de validación y la prueba de precio para C2."
+      ],
+      "evidence": [
+        "2026-12-01: founder/pricing.md documenta Gs 500.000 de alta al contado o en tres pagos, Gs 250.000 al mes y Google Calendar como complemento propuesto por Gs 50.000.",
+        "2026-12-01: founder/numbers.json conserva el tipo de cambio BCP, la estimación de IA y los costos pendientes del alta y del complemento.",
+        "2026-12-01: founder/pricing-curve.md registra que falta la evidencia de disposición a pagar."
+      ]
+    },
+    {
+      "id": "MKT-002",
+      "name": "Mapa comercial para el piloto de recepción dental",
+      "description": "Priorizar cuentas odontológicas de Gran Asunción y mapear sus alternativas para preparar las cotizaciones del criterio C2.",
+      "dependencies": ["MKT-001"],
+      "owner": "coordinador",
+      "status": "done",
+      "acceptance": [
+        "El mapa identifica clínicas con un canal comercial público y explica qué validar con cada una.",
+        "El inventario competitivo distingue servicio directo, software alternativo y atención manual e incluye alcance, precios públicos y fuentes.",
+        "El acta refleja C1 como completada por el fundador y preserva C2 abierto hasta tener evidencia de ventas pagadas."
+      ],
+      "evidence": [
+        "2026-12-01: founder/competitors.md incluye ocho prospectos, un mapa de posicionamiento y el plan de validación comercial.",
+        "2026-12-01: founder/competitors.csv registra ocho competidores y un sustituto con fuentes fechadas.",
+        "2026-12-01: founder/board.md enlaza el mapa y registra la transición de C1 a C2."
+      ]
+    },
+    {
+      "id": "MKT-001",
+      "name": "Evaluación comercial de Puntocode por la junta Founder",
+      "description": "Evaluar la propuesta del bot gestionado para pymes de Paraguay mediante tres perspectivas y consolidar sus condiciones en una lista verificable.",
+      "dependencies": [],
+      "owner": "coordinador",
+      "status": "done",
+      "acceptance": [
+        "La idea y el brief se basan en docs/product-marketing.md y explicitan los datos comerciales pendientes.",
+        "Tres evaluadores independientes entregan un voto, un puntaje y tres riesgos priorizados cada uno.",
+        "El acta consolida votos, puntaje promedio, riesgos compartidos, desacuerdos y todas las condiciones con evidencia esperada."
+      ],
+      "evidence": [
+        "2026-12-01: founder/idea.md y founder/board/brief.md registran la fuente comercial y los dos precios por definir.",
+        "2026-12-01: founder/board/offers.md, founder/board/monopoly.md y founder/board/product.md registran los tres votos independientes.",
+        "2026-12-01: founder/board.md documenta tres votos por financiar con condiciones, promedio 5,67/10 y ocho condiciones que cubren las diez condiciones de los memos.",
+        "2026-12-01: founder/idea.md documenta el alta de tenants vía Postman y prioriza un piloto de recepción para clínicas, con precios fijos, horarios y derivación de solicitudes de turno."
+      ]
+    },
+    {
       "id": "DEP-001",
       "name": "Workflow de despliegue a Linode con GitHub Actions",
       "description": "Configurar GitHub Actions para compilar el backend NestJS y desplegarlo vía rsync + PM2 hacia Linode con ejecución de migraciones de producción.",

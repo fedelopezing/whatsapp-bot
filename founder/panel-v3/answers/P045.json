@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Si mi recepción igual tiene que entrar a confirmar cada turno en la agenda, no veo claro cuánto trabajo real nos saca en las horas pico. Por más que sea llave en mano, prefiero no tocar el flujo del consultorio si no me demuestra que de verdad desahoga a la gente.",
+  "objection": "Si recepción igual tiene que confirmar manualmente, parece que seguimos haciendo casi el mismo trabajo y el bot solo filtra preguntas que ya respondemos rápido.",
+  "would_change_my_mind": "Ver en vivo con casos reales nuestros cuánto tiempo ahorra recepción al cierre del día y comprobar que el equipo casi no tiene que hacer nada para arrancar.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 250000,
+  "price_too_expensive": 400000
+}

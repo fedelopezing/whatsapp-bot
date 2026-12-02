@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Ya tenemos agenda digital y un proceso armado que nos funciona bien, así que no veo la necesidad si recepción igual tiene que confirmar cada turno.",
+  "objection": "Si recepción igual tiene que confirmar, necesito ver qué tarea le ahorra de verdad y asegurarme de que no le sume pasos ni otra bandeja que revisar.",
+  "would_change_my_mind": "Que se conecte directo con nuestra agenda digital para evitar confirmar dos veces, o que recepción lo pruebe y me confirme que realmente le saca trabajo.",
+  "price_too_cheap": 50000,
+  "price_cheap": 100000,
+  "price_expensive": 220000,
+  "price_too_expensive": 350000
+}

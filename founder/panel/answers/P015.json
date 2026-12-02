@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Por más que prometa español paraguayo, no confío en que un bot atienda bien a mis compradores sin sonar robótico ni espantar leads caros, y menos sin saber si al conectar mi número a la API de Meta voy a perder mi WhatsApp Business del celular.",
+  "objection": "Me preocupa perder el uso de mi WhatsApp Business en el teléfono al pasar a la API oficial de Meta y que la IA responda mal o frío a consultas reales de InfoCasas y Meta Ads.",
+  "would_change_my_mind": "Ver primero una demo real atendiendo en voseo paraguayo sin parecer bot y que me aseguren que no pierdo mi WhatsApp Business en el celular o poder probarlo con un número secundario antes de tocar el principal.",
+  "price_too_cheap": 60000,
+  "price_cheap": 150000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

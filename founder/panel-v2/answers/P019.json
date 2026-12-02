@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Por más que prometan voseo y prueba gratis, desconfío de que un bot atienda a los prospectos caros que me llegan de Meta Ads sin sonar robótico o espantarlos. Hoy ya nos arreglamos con WhatsApp Business y nuestro CRM, y además tener que actualizar una planilla aparte no me convence.",
+  "objection": "Que la IA no entienda el trato inmobiliario real acá en Gran Asunción —como consultas sobre financiación, permutas o regateo— y termine quemando leads por los que ya pagué pauta, sumado a tener que cargar precios en otra planilla fuera de mi CRM.",
+  "would_change_my_mind": "Ver una conversación real y completa de otra inmobiliaria de Asunción usando este sistema con leads de Meta Ads sin que el cliente note que habla con un bot, y que se sincronice directo con nuestro CRM sin usar planillas.",
+  "price_too_cheap": 100000,
+  "price_cheap": 200000,
+  "price_expensive": 450000,
+  "price_too_expensive": 800000
+}

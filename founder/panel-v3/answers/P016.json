@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "En mi consultorio individual la recepción maneja bien los mensajes, así que no veo que estemos perdiendo tantos turnos como para justificar otro gasto fijo de Gs 150.000 cada mes.",
+  "objection": "Me preocupa meter una herramienta que le sume pasos a mi recepcionista para revisar pedidos prefiltrados cuando ella hoy resuelve directo, sin tener claro cuántos turnos nuevos realmente va a recuperar.",
+  "would_change_my_mind": "Que mi recepcionista lo pruebe sin cambiar nada de su rutina diaria y en dos semanas nos muestre turnos concretos recuperados fuera de horario que cubran de sobra el abono.",
+  "price_too_cheap": 40000,
+  "price_cheap": 70000,
+  "price_expensive": 120000,
+  "price_too_expensive": 160000
+}
